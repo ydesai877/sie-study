@@ -4,6 +4,8 @@ import { QUESTION_BY_ID, shuffle } from '../lib/questions'
 import { cardsFor, idsFor } from '../lib/subjects'
 import { dueQueue, unseen } from '../lib/srs'
 import { recordAnswer, gradeCard } from '../lib/actions'
+import { useFocusMode } from '../lib/focus'
+import { Confetti } from '../components/Celebration'
 import QuestionCard from '../components/QuestionCard'
 import Flashcard from '../components/Flashcard'
 
@@ -18,6 +20,7 @@ export default function Review({ subject = 'sie' }) {
   )
   // session: { queue: [ids], current: id | null, done: n }
   const [session, setSession] = useState(null)
+  useFocusMode(!!session)
 
   const allIds = idsFor(subject, state.cards)
   const due = dueQueue(allIds, state.srs)
@@ -62,6 +65,7 @@ export default function Review({ subject = 'sie' }) {
     const backSoon = dueQueue(queue, state.srs, Date.now() + 15 * 60 * 1000).length
     return (
       <div>
+        {done > 0 && <Confetti count={40} />}
         <h1>Review complete</h1>
         <div className="card">
           <p>{done} items reviewed.</p>
@@ -77,13 +81,11 @@ export default function Review({ subject = 'sie' }) {
     )
   }
 
-  const remaining = queue.filter((id) => isDueNow(id, state.srs)).length
   const q = QUESTION_BY_ID[current]
 
   return (
     <div>
-      <div className="row" style={{ justifyContent: 'space-between', marginBottom: '0.5rem' }}>
-        <span className="muted small">{remaining} remaining · {done} done</span>
+      <div className="row" style={{ justifyContent: 'flex-end', marginBottom: '0.5rem' }}>
         <button className="btn secondary sm" onClick={() => setSession(null)}>Stop</button>
       </div>
       {q ? (

@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react'
 import { chapterName } from '../data/chapters'
 import { recordAnswer, recordExam } from '../lib/actions'
+import { useFocusMode } from '../lib/focus'
 import QuestionCard from './QuestionCard'
+import { Confetti, ScoreRing } from './Celebration'
 
 export const PASS = 0.7
 
@@ -15,6 +17,7 @@ export function fmt(sec) {
 // qs: questions in the order to show them. seconds: time limit.
 // label: saved with the result (for example "Mastery Exam II"). shuffle: shuffle A-D choices.
 export default function ExamRunner({ qs, seconds, label = 'Mock Exam', shuffle = true, onExit }) {
+  useFocusMode()
   const [exam, setExam] = useState(() => {
     const now = Date.now()
     return { i: 0, picks: {}, start: now, deadline: now + seconds * 1000, salt: String(now) }
@@ -55,9 +58,11 @@ export default function ExamRunner({ qs, seconds, label = 'Mock Exam', shuffle =
     const passed = result.score / result.total >= PASS
     return (
       <div>
+        {passed && <Confetti />}
         <h1>{label} result</h1>
         <div className="card">
-          <div className="row" style={{ gap: '2rem' }}>
+          <ScoreRing pct={pct} />
+          <div className="row" style={{ gap: '2rem', justifyContent: 'center' }}>
             <div className="stat"><div className="value" style={{ color: passed ? 'var(--proficient)' : 'var(--weak)' }}>{pct}%</div><div className="label">{passed ? 'Pass' : 'Below 70%'} · {result.score} of {result.total}</div></div>
             <div className="stat"><div className="value">{fmt(result.seconds)}</div><div className="label">time used</div></div>
           </div>
@@ -106,21 +111,21 @@ export default function ExamRunner({ qs, seconds, label = 'Mock Exam', shuffle =
     <div>
       <div className="row" style={{ justifyContent: 'space-between' }}>
         <span className={`timer ${left < 300 ? 'low' : ''}`}>{fmt(left)} left</span>
-        <span className="muted small">{label} · {Object.keys(picks).length} of {qs.length} answered</span>
+        <span className="muted small">{label}</span>
         <button className="btn danger sm" onClick={() => { if (confirm('Submit the exam now?')) finish() }}>Submit exam</button>
       </div>
-      <div className="progressbar"><div style={{ width: `${(i / qs.length) * 100}%` }} /></div>
       <QuestionCard
         key={q.id}
         q={q}
-        index={i}
-        total={qs.length}
         mode="exam"
         salt={exam.salt}
         shuffle={shuffle}
         initialPick={picks[q.id]?.idx ?? null}
         onAnswer={(ok, idx) => setExam((e) => ({ ...e, picks: { ...e.picks, [q.id]: { ok, idx } } }))}
-        onNext={() => (i + 1 >= qs.length ? finish() : setExam((e) => ({ ...e, i: e.i + 1 })))}
+        onNext={() => {
+          if (i + 1 < qs.length) setExam((e) => ({ ...e, i: e.i + 1 }))
+          else if (confirm('That was the last question. Submit the exam?')) finish()
+        }}
       />
       <div className="row">
         <button className="btn secondary sm" disabled={i === 0} onClick={() => setExam((e) => ({ ...e, i: e.i - 1 }))}>Previous</button>

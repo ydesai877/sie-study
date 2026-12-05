@@ -27,13 +27,15 @@ export default function PracticeMode({ query, initialTab, subject = 'sie' }) {
 
   return (
     <div>
-      <h1>Practice mode</h1>
-      <div className="tabs">
-        {tabs.map(([key, label]) => (
-          <button key={key} className={tab === key ? 'active' : ''} onClick={() => setTab(key)}>
-            {label}
-          </button>
-        ))}
+      <div className="mode-head">
+        <h1>Practice mode</h1>
+        <div className="tabs">
+          {tabs.map(([key, label]) => (
+            <button key={key} className={tab === key ? 'active' : ''} onClick={() => setTab(key)}>
+              {label}
+            </button>
+          ))}
+        </div>
       </div>
       {tab === 'questions' && <Practice query={query} />}
       {tab === 'flashcards' && <Flashcards subject={subject} />}

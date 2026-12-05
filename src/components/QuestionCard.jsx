@@ -4,11 +4,24 @@ import { chapterName } from '../data/chapters'
 
 const LETTERS = 'ABCDEFGH'
 
+// Pace target per question. The real SIE gives 105 minutes for 85 questions (75 scored plus
+// 10 unscored), about 74 seconds each. The bar fills over this time, turns amber, then red.
+// It never moves you on. In practice mode it stops when you check your answer.
+export const PACE_SECONDS = 75
+
+function PaceBar({ paused }) {
+  return (
+    <div className="pace" aria-hidden="true" title={`Pace: about ${PACE_SECONDS} seconds per question`}>
+      <div className="pace-fill" style={{ animationDuration: `${PACE_SECONDS}s`, animationPlayState: paused ? 'paused' : 'running' }} />
+    </div>
+  )
+}
+
 // One multiple-choice question. Parents pass key={q.id} so state resets per question.
 // mode 'practice': reveal answer + explanation on submit, then Next.
 // mode 'exam': no feedback, just record the pick and move on.
 // shuffle false keeps Cerifi's A-D order (used by the Exams page).
-export default function QuestionCard({ q, index, total, mode = 'practice', onAnswer, onNext, initialPick = null, salt, shuffle = true }) {
+export default function QuestionCard({ q, mode = 'practice', onAnswer, onNext, initialPick = null, salt, shuffle = true }) {
   const [sessionSalt] = useState(() => salt ?? String(Date.now()))
   const view = useMemo(
     () => (shuffle ? shuffleChoices(q, sessionSalt) : { choices: q.choices, answer: q.answer }),
@@ -46,8 +59,8 @@ export default function QuestionCard({ q, index, total, mode = 'practice', onAns
 
   return (
     <div className="card">
+      <PaceBar paused={showFeedback} />
       <div className="qmeta">
-        {index != null && total != null && <span>Question {index + 1} of {total} · </span>}
         {chapterName(q.chapter)}
         {q.section ? ` · ${q.section}` : ''}
         {q.topic ? ` · ${q.topic}` : ''}
@@ -81,7 +94,7 @@ export default function QuestionCard({ q, index, total, mode = 'practice', onAns
           <button className="btn" disabled={pick == null} onClick={submit}>Check</button>
         )}
         {(showFeedback || mode === 'exam') && (
-          <button className="btn" onClick={onNext}>{total != null && index + 1 === total ? 'Finish' : 'Next'}</button>
+          <button className="btn" onClick={onNext}>Next</button>
         )}
       </div>
     </div>

@@ -193,3 +193,57 @@ details summary { cursor: pointer; font-weight: 600; padding: 0.35rem 0; }
 .je-build select, .je-build input { width: auto; flex: 1 1 9rem; }
 .je-table td.num { font-variant-numeric: tabular-nums; }
 .je-table td.cr { padding-left: 2rem; }
+
+/* Pace bar (question sessions) */
+.pace { height: 4px; background: var(--line); border-radius: 2px; overflow: hidden; margin: 0 0 1rem; }
+.pace-fill { height: 100%; width: 0; animation-name: pace; animation-timing-function: linear; animation-fill-mode: forwards; }
+@keyframes pace {
+  0% { width: 0; background: var(--proficient); }
+  60% { background: var(--proficient); }
+  80% { background: var(--borderline); }
+  100% { width: 100%; background: var(--weak); }
+}
+
+/* Focus mode: question sessions hide the menu and use a calm, centered stage (see lib/focus.js) */
+html.focus body { background: radial-gradient(900px 420px at 50% -80px, var(--accent-soft), transparent 70%), var(--bg); }
+html.focus .nav, html.focus .mode-head { display: none; }
+html.focus .main { max-width: 780px; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+html.focus .card { border-radius: 18px; padding: 1.5rem 1.75rem; box-shadow: 0 12px 32px rgba(20, 30, 60, 0.07); }
+html.focus .question-text { font-size: 1.3rem; line-height: 1.5; margin-bottom: 1.25rem; }
+html.focus .qmeta { letter-spacing: 0.02em; }
+html.focus .choice {
+  display: flex; gap: 0.9rem; align-items: flex-start; padding: 1rem 1.1rem; margin-bottom: 0.65rem;
+  border: 2px solid var(--line); border-radius: 14px; font-size: 1.05rem; line-height: 1.45;
+  transition: transform 0.12s, border-color 0.12s, background 0.12s, box-shadow 0.12s;
+}
+html.focus .choice:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(20, 30, 60, 0.08); }
+html.focus .choice:active:not(:disabled) { transform: translateY(0) scale(0.995); }
+html.focus .choice .letter {
+  flex: none; display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem;
+  border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-size: 0.9rem;
+}
+html.focus .choice.selected { box-shadow: 0 0 0 4px var(--accent-soft); }
+html.focus .choice.selected .letter { background: var(--accent); color: var(--surface); }
+html.focus .choice.correct { animation: q-pop 0.35s ease-out; }
+html.focus .choice.correct .letter { background: var(--proficient); color: var(--surface); }
+html.focus .choice.wrong { animation: q-shake 0.35s ease-out; }
+html.focus .choice.wrong .letter { background: var(--weak); color: var(--surface); }
+html.focus .explain { border-radius: 0 12px 12px 0; animation: q-rise 0.3s ease-out; }
+@keyframes q-pop { 0% { transform: scale(0.98); } 60% { transform: scale(1.015); } 100% { transform: scale(1); } }
+@keyframes q-shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+@keyframes q-rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* End-of-round celebration */
+.ring { position: relative; width: 160px; height: 160px; margin: 0.25rem auto 0.75rem; }
+.ring-label { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 700; }
+.confetti { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 20; }
+.confetti span { position: absolute; top: -20px; border-radius: 2px; opacity: 0; animation-name: confetti-fall; animation-timing-function: ease-in; animation-fill-mode: forwards; }
+@keyframes confetti-fall {
+  0% { opacity: 1; transform: translate(0, 0) rotate(var(--rot)); }
+  100% { opacity: 0; transform: translate(var(--drift), 105vh) rotate(calc(var(--rot) + 540deg)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.focus .choice, html.focus .explain { animation: none; transition: none; }
+  .confetti { display: none; }
+  .ring circle { transition: none !important; }
+}

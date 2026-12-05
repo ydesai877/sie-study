@@ -1,26 +1,32 @@
 import { useState } from 'react'
 import { chapterName } from '../data/chapters'
 import { recordAnswer } from '../lib/actions'
+import { useFocusMode } from '../lib/focus'
 import QuestionCard from './QuestionCard'
+import { Confetti, ScoreRing, roundMessage } from './Celebration'
 
 // Practice session: instant feedback after each question, summary at the end.
 // Wrong answers go into the Daily Review queue through recordAnswer.
+// The session hides how many questions are left, so you can stay on the question in front of you.
 // numbered: show the question's position in the list on the summary (for Cerifi exams).
 export default function PracticeRunner({ qs, shuffle = true, numbered = false, onRestart, onExit, restartLabel = 'Another round', exitLabel = 'Change filters' }) {
+  useFocusMode()
   const [i, setI] = useState(0)
   const [results, setResults] = useState([])
   const correct = results.filter((r) => r.correct).length
 
   if (i >= qs.length) {
     const pct = qs.length ? Math.round((correct / qs.length) * 100) : 0
+    const msg = roundMessage(pct)
     const missed = results.filter((r) => !r.correct)
     return (
       <div>
-        <h1>Session complete</h1>
+        {msg.confetti && <Confetti />}
+        <div className="qmeta">Session complete</div>
+        <h1>{msg.title}</h1>
         <div className="card">
-          <div className="row">
-            <div className="stat"><div className="value">{pct}%</div><div className="label">{correct} of {qs.length} correct</div></div>
-          </div>
+          <ScoreRing pct={pct} />
+          <p className="muted" style={{ textAlign: 'center' }}>{correct} of {qs.length} correct. {msg.sub}</p>
           {missed.length > 0 && (
             <>
               <h3 style={{ marginTop: '1rem' }}>Missed</h3>
@@ -48,12 +54,9 @@ export default function PracticeRunner({ qs, shuffle = true, numbered = false, o
   const q = qs[i]
   return (
     <div>
-      <div className="progressbar"><div style={{ width: `${(i / qs.length) * 100}%` }} /></div>
       <QuestionCard
         key={q.id}
         q={q}
-        index={i}
-        total={qs.length}
         mode="practice"
         shuffle={shuffle}
         onAnswer={(ok) => {
