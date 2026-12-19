@@ -59,13 +59,13 @@ export default function PracticeRunner({ qs, shuffle = true, numbered = false, o
         q={q}
         mode="practice"
         shuffle={shuffle}
+        onExit={onExit}
         onAnswer={(ok) => {
           recordAnswer(q.id, ok, 'practice')
           setResults((r) => [...r, { q, correct: ok }])
         }}
         onNext={() => setI((n) => n + 1)}
       />
-      <button className="btn secondary sm" onClick={onExit}>End session</button>
     </div>
   )
 }

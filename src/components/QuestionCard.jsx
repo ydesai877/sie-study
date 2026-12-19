@@ -21,7 +21,7 @@ function PaceBar({ paused }) {
 // mode 'practice': reveal answer + explanation on submit, then Next.
 // mode 'exam': no feedback, just record the pick and move on.
 // shuffle false keeps Cerifi's A-D order (used by the Exams page).
-export default function QuestionCard({ q, mode = 'practice', onAnswer, onNext, initialPick = null, salt, shuffle = true }) {
+export default function QuestionCard({ q, onExit, mode = 'practice', onAnswer, onNext, initialPick = null, salt, shuffle = true }) {
   const [sessionSalt] = useState(() => salt ?? String(Date.now()))
   const view = useMemo(
     () => (shuffle ? shuffleChoices(q, sessionSalt) : { choices: q.choices, answer: q.answer }),
@@ -58,8 +58,12 @@ export default function QuestionCard({ q, mode = 'practice', onAnswer, onNext, i
   const showFeedback = mode === 'practice' && submitted
 
   return (
-    <div className="card">
+    <>
+    <div className="hud-bar">
+      {onExit && <button type="button" className="hud-x" aria-label="End session" title="End session" onClick={onExit}>✕</button>}
       <PaceBar paused={showFeedback} />
+    </div>
+    <div className="card">
       <div className="qmeta">
         {chapterName(q.chapter)}
         {q.section ? ` · ${q.section}` : ''}
@@ -98,5 +102,6 @@ export default function QuestionCard({ q, mode = 'practice', onAnswer, onNext, i
         )}
       </div>
     </div>
+    </>
   )
 }

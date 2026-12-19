@@ -118,6 +118,7 @@ export default function ExamRunner({ qs, seconds, label = 'Mock Exam', shuffle =
         key={q.id}
         q={q}
         mode="exam"
+        onExit={() => { if (confirm('Leave this exam? Your answers will not be saved.')) onExit() }}
         salt={exam.salt}
         shuffle={shuffle}
         initialPick={picks[q.id]?.idx ?? null}
