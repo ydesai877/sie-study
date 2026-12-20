@@ -50,8 +50,9 @@ export default function MockExam() {
       {history.length > 0 && (
         <div className="card">
           <h3>Past exams</h3>
+          <p className="small muted"><a href="#/past-exams">See all past exams</a></p>
           <table>
-            <thead><tr><th>Date</th><th>Exam</th><th className="right">Score</th><th className="right">Time</th></tr></thead>
+            <thead><tr><th>Date</th><th>Exam</th><th className="right">Score</th><th className="right">Time</th><th></th></tr></thead>
             <tbody>
               {history.map((e) => (
                 <tr key={e.ts}>
@@ -59,6 +60,7 @@ export default function MockExam() {
                   <td>{e.label ?? 'Mock Exam'}</td>
                   <td className="right" style={{ color: e.score / e.total >= PASS ? 'var(--proficient)' : 'var(--weak)' }}>{Math.round((e.score / e.total) * 100)}% ({e.score}/{e.total})</td>
                   <td className="right">{fmt(e.seconds)}</td>
+                  <td className="right">{e.answers ? <a href={`#/past-exams?ts=${e.ts}`}>Review</a> : <span className="muted small">no detail</span>}</td>
                 </tr>
               ))}
             </tbody>

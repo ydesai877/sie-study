@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react'
 import { chapterName } from '../data/chapters'
 import { recordAnswer, recordExam } from '../lib/actions'
+import { useStore } from '../lib/store'
 import { useFocusMode } from '../lib/focus'
+import { shuffleChoices } from '../lib/questions'
 import QuestionCard from './QuestionCard'
 import { Confetti, ScoreRing } from './Celebration'
 
@@ -18,6 +20,7 @@ export function fmt(sec) {
 // label: saved with the result (for example "Mastery Exam II"). shuffle: shuffle A-D choices.
 export default function ExamRunner({ qs, seconds, label = 'Mock Exam', shuffle = true, onExit }) {
   useFocusMode()
+  const terms = useStore().terms
   const [exam, setExam] = useState(() => {
     const now = Date.now()
     return { i: 0, picks: {}, start: now, deadline: now + seconds * 1000, salt: String(now) }
@@ -38,7 +41,14 @@ export default function ExamRunner({ qs, seconds, label = 'Mock Exam', shuffle =
       if (ok) c.correct++
       recordAnswer(q.id, ok, 'exam', { schedule: false })
     }
-    const res = { ts: Date.now(), label, score: correct, total: qs.length, seconds: Math.round((Date.now() - start) / 1000), byChapter }
+    // Saved so Past Exams can show each question again. pick = index in the question's own choice list (null = skipped).
+    const answers = qs.map((q) => {
+      const idx = picks[q.id]?.idx
+      if (idx == null) return { id: q.id, pick: null }
+      const shown = shuffle ? shuffleChoices(q, exam.salt).choices[idx] : q.choices[idx]
+      return { id: q.id, pick: q.choices.indexOf(shown) }
+    })
+    const res = { ts: Date.now(), label, score: correct, total: qs.length, seconds: Math.round((Date.now() - start) / 1000), byChapter, answers }
     recordExam(res)
     setResult({ ...res, missed: qs.filter((q) => picks[q.id]?.ok !== true), picks })
     setExam(null)
@@ -66,6 +76,10 @@ export default function ExamRunner({ qs, seconds, label = 'Mock Exam', shuffle =
             <div className="stat"><div className="value" style={{ color: passed ? 'var(--proficient)' : 'var(--weak)' }}>{pct}%</div><div className="label">{passed ? 'Pass' : 'Below 70%'} · {result.score} of {result.total}</div></div>
             <div className="stat"><div className="value">{fmt(result.seconds)}</div><div className="label">time used</div></div>
           </div>
+          {(() => {
+            const n = terms.filter((t) => t.ts >= result.ts - result.seconds * 1000).length
+            return n > 0 && <p className="small" style={{ marginTop: '1rem' }}>{n} {n === 1 ? 'term' : 'terms'} logged in this exam. <a href="#/codex">Open the Codex</a></p>
+          })()}
           <h3 style={{ marginTop: '1rem' }}>By chapter</h3>
           <table>
             <tbody>

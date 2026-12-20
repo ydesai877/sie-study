@@ -1,0 +1,603 @@
+[
+ {
+  "term": "Common stock",
+  "chapter": 1,
+  "aliases": [
+   "common shares"
+  ],
+  "definition": "Ownership share in a company. Holders vote and may get dividends. They are paid last if the company fails."
+ },
+ {
+  "term": "Preferred stock",
+  "chapter": 1,
+  "aliases": [
+   "preferred shares"
+  ],
+  "definition": "Stock with a fixed dividend. Holders are paid before common holders for dividends and in liquidation. They usually have no vote."
+ },
+ {
+  "term": "Ex-dividend date",
+  "chapter": 1,
+  "aliases": [
+   "ex-date",
+   "ex dividend"
+  ],
+  "definition": "The first day a stock trades without its declared dividend. A buyer on or after this date does not get the dividend. Under T+1 settlement it is the same day as the record date."
+ },
+ {
+  "term": "ADR (American depositary receipt)",
+  "chapter": 1,
+  "aliases": [
+   "american depositary receipt"
+  ],
+  "definition": "A US-traded certificate that represents shares of a foreign company. A US bank issues it."
+ },
+ {
+  "term": "Preemptive rights",
+  "chapter": 1,
+  "aliases": [],
+  "definition": "The right of current holders to buy new shares before the public, so they can keep their percentage of ownership."
+ },
+ {
+  "term": "Coupon rate",
+  "chapter": 2,
+  "aliases": [
+   "coupon",
+   "nominal yield"
+  ],
+  "definition": "The fixed annual interest rate a bond pays, as a percent of par value."
+ },
+ {
+  "term": "Current yield",
+  "chapter": 2,
+  "aliases": [],
+  "definition": "Annual interest divided by the current market price of the bond."
+ },
+ {
+  "term": "Yield to maturity (YTM)",
+  "chapter": 2,
+  "aliases": [
+   "ytm"
+  ],
+  "definition": "The total annual return if you hold a bond to maturity. It includes interest and any gain or loss from buying at a discount or premium."
+ },
+ {
+  "term": "Zero-coupon bond",
+  "chapter": 2,
+  "aliases": [
+   "zero coupon",
+   "zero"
+  ],
+  "definition": "A bond that pays no interest. It sells at a deep discount and pays par at maturity. The owner pays tax each year on the accreted amount."
+ },
+ {
+  "term": "Premium bond",
+  "chapter": 2,
+  "aliases": [],
+  "definition": "A bond that sells above par. Its coupon rate is higher than the market yield."
+ },
+ {
+  "term": "Discount bond",
+  "chapter": 2,
+  "aliases": [],
+  "definition": "A bond that sells below par. Its coupon rate is lower than the market yield."
+ },
+ {
+  "term": "Interest rate risk",
+  "chapter": 3,
+  "aliases": [],
+  "definition": "The risk that bond prices fall when interest rates rise. Longer maturities carry more of this risk."
+ },
+ {
+  "term": "Call risk",
+  "chapter": 3,
+  "aliases": [
+   "callable bond"
+  ],
+  "definition": "The risk that an issuer redeems a callable bond early, usually after rates fall. The holder must reinvest at a lower rate."
+ },
+ {
+  "term": "Treasury bill (T-bill)",
+  "chapter": 4,
+  "aliases": [
+   "t-bill",
+   "t bill"
+  ],
+  "definition": "A US government security with a maturity of one year or less. It pays no interest and sells at a discount to par."
+ },
+ {
+  "term": "Treasury note (T-note)",
+  "chapter": 4,
+  "aliases": [
+   "t-note",
+   "t note"
+  ],
+  "definition": "A US government security with a maturity of 2 to 10 years. It pays interest every six months."
+ },
+ {
+  "term": "Treasury bond (T-bond)",
+  "chapter": 4,
+  "aliases": [
+   "t-bond",
+   "t bond"
+  ],
+  "definition": "A US government security with a maturity of more than 10 years, up to 30. It pays interest every six months."
+ },
+ {
+  "term": "TIPS (Treasury inflation-protected securities)",
+  "chapter": 4,
+  "aliases": [
+   "tips"
+  ],
+  "definition": "A Treasury security whose principal rises and falls with the Consumer Price Index. Interest is paid on the adjusted principal."
+ },
+ {
+  "term": "General obligation (GO) bond",
+  "chapter": 5,
+  "aliases": [
+   "go bond",
+   "general obligation bond"
+  ],
+  "definition": "A municipal bond backed by the taxing power of the issuer. Voters usually must approve it."
+ },
+ {
+  "term": "Revenue bond",
+  "chapter": 5,
+  "aliases": [],
+  "definition": "A municipal bond paid from the income of a specific project, such as a toll road or an airport."
+ },
+ {
+  "term": "Commercial paper",
+  "chapter": 5,
+  "aliases": [],
+  "definition": "Short-term, unsecured corporate debt. It matures in 270 days or less and sells at a discount."
+ },
+ {
+  "term": "Open-end fund (mutual fund)",
+  "chapter": 6,
+  "aliases": [
+   "mutual fund",
+   "open end fund"
+  ],
+  "definition": "A fund that sells and redeems shares all the time at net asset value (plus any sales charge). It has no fixed number of shares."
+ },
+ {
+  "term": "Closed-end fund",
+  "chapter": 6,
+  "aliases": [
+   "closed end fund"
+  ],
+  "definition": "A fund with a fixed number of shares that trade on an exchange or over the counter at market price. The price can differ from NAV."
+ },
+ {
+  "term": "ETF (exchange-traded fund)",
+  "chapter": 6,
+  "aliases": [
+   "exchange traded fund",
+   "etf"
+  ],
+  "definition": "A fund that tracks an index and trades on an exchange all day at market price. It can trade at a premium or discount to NAV."
+ },
+ {
+  "term": "12b-1 fee",
+  "chapter": 6,
+  "aliases": [
+   "12b-1"
+  ],
+  "definition": "An annual fund fee for distribution and service. The most is 0.75% for distribution plus 0.25% for service, 1% in total."
+ },
+ {
+  "term": "Breakpoint",
+  "chapter": 6,
+  "aliases": [
+   "breakpoint sale"
+  ],
+  "definition": "The investment amount at which a fund offers a lower sales charge. A rep must not sell just below a breakpoint."
+ },
+ {
+  "term": "Letter of intent (LOI)",
+  "chapter": 6,
+  "aliases": [
+   "loi",
+   "letter of intent"
+  ],
+  "definition": "A promise to invest a set amount within 13 months to get the lower sales charge for that amount. It can backdate up to 90 days."
+ },
+ {
+  "term": "REIT (real estate investment trust)",
+  "chapter": 6,
+  "aliases": [
+   "reit"
+  ],
+  "definition": "A company that owns or finances real estate and passes most income to shareholders as dividends. Shares trade like stocks."
+ },
+ {
+  "term": "Bid price",
+  "chapter": 7,
+  "aliases": [
+   "bid"
+  ],
+  "definition": "The highest price a buyer will pay now. A customer who sells at the market gets the bid."
+ },
+ {
+  "term": "Ask price",
+  "chapter": 7,
+  "aliases": [
+   "ask",
+   "offer",
+   "offer price"
+  ],
+  "definition": "The lowest price a seller will accept now. A customer who buys at the market pays the ask."
+ },
+ {
+  "term": "Limit order",
+  "chapter": 7,
+  "aliases": [],
+  "definition": "An order to buy at or below, or sell at or above, a set price. It may not fill."
+ },
+ {
+  "term": "Stop order",
+  "chapter": 7,
+  "aliases": [
+   "stop loss order"
+  ],
+  "definition": "An order that becomes a market order when the stop price trades. A sell stop sits below the market. A buy stop sits above it."
+ },
+ {
+  "term": "Stop-limit order",
+  "chapter": 7,
+  "aliases": [],
+  "definition": "An order that becomes a limit order, not a market order, when the stop price trades."
+ },
+ {
+  "term": "Short sale",
+  "chapter": 7,
+  "aliases": [
+   "selling short",
+   "short selling"
+  ],
+  "definition": "A sale of borrowed shares. The seller hopes to buy them back later at a lower price. The loss is unlimited if the price rises."
+ },
+ {
+  "term": "Settlement date",
+  "chapter": 8,
+  "aliases": [
+   "t+1",
+   "regular way settlement"
+  ],
+  "definition": "The day a trade is paid for and delivered. Regular-way settlement is one business day after the trade date (T+1) for stocks, bonds, and most other securities."
+ },
+ {
+  "term": "Call option",
+  "chapter": 9,
+  "aliases": [
+   "call",
+   "calls"
+  ],
+  "definition": "A contract that gives the buyer the right to buy 100 shares at the strike price until expiration. The seller must sell if the buyer exercises."
+ },
+ {
+  "term": "Put option",
+  "chapter": 9,
+  "aliases": [
+   "put",
+   "puts"
+  ],
+  "definition": "A contract that gives the buyer the right to sell 100 shares at the strike price until expiration. The seller must buy if the buyer exercises."
+ },
+ {
+  "term": "Strike price",
+  "chapter": 9,
+  "aliases": [
+   "exercise price"
+  ],
+  "definition": "The fixed price at which the holder of an option can buy (call) or sell (put) the stock."
+ },
+ {
+  "term": "Premium (option)",
+  "chapter": 9,
+  "aliases": [
+   "option premium"
+  ],
+  "definition": "The price the buyer pays the seller for an option, quoted per share. A contract covers 100 shares."
+ },
+ {
+  "term": "In the money",
+  "chapter": 9,
+  "aliases": [
+   "in-the-money",
+   "itm"
+  ],
+  "definition": "A call is in the money when the stock is above the strike. A put is in the money when the stock is below the strike."
+ },
+ {
+  "term": "Option break-even",
+  "chapter": 9,
+  "aliases": [
+   "breakeven",
+   "break even"
+  ],
+  "definition": "Call: strike plus premium. Put: strike minus premium."
+ },
+ {
+  "term": "Time value",
+  "chapter": 9,
+  "aliases": [],
+  "definition": "The part of an option premium above its intrinsic value. It falls to zero at expiration."
+ },
+ {
+  "term": "Covered call",
+  "chapter": 9,
+  "aliases": [],
+  "definition": "Owning the stock and selling a call on it. It earns premium income and caps the gain if the stock rises."
+ },
+ {
+  "term": "Protective put",
+  "chapter": 9,
+  "aliases": [
+   "married put"
+  ],
+  "definition": "Owning the stock and buying a put on it. It limits the loss if the stock falls."
+ },
+ {
+  "term": "OCC (Options Clearing Corporation)",
+  "chapter": 9,
+  "aliases": [
+   "options clearing corporation",
+   "occ"
+  ],
+  "definition": "The clearing house that issues and guarantees listed options."
+ },
+ {
+  "term": "Suitability",
+  "chapter": 10,
+  "aliases": [
+   "know your customer",
+   "kyc"
+  ],
+  "definition": "A rep must have a reasonable basis to think a recommendation fits the customer. Customer information includes age, income, goals, risk tolerance, and time horizon."
+ },
+ {
+  "term": "Regulation Best Interest (Reg BI)",
+  "chapter": 10,
+  "aliases": [
+   "reg bi",
+   "regulation bi"
+  ],
+  "definition": "A rule that requires a broker-dealer to act in the best interest of a retail customer when it recommends a securities transaction or strategy. It has four duties: disclosure, care, conflict of interest, and compliance."
+ },
+ {
+  "term": "Margin account",
+  "chapter": 11,
+  "aliases": [
+   "margin"
+  ],
+  "definition": "A customer account that lets the customer borrow from the broker to buy securities. Regulation T sets the initial requirement at 50%."
+ },
+ {
+  "term": "JTWROS (joint tenants with rights of survivorship)",
+  "chapter": 11,
+  "aliases": [
+   "joint tenants with rights of survivorship",
+   "jtwros"
+  ],
+  "definition": "A joint account. When an owner dies, the shares go to the surviving owners, not to the estate."
+ },
+ {
+  "term": "Tenants in common (TIC)",
+  "chapter": 11,
+  "aliases": [
+   "tic",
+   "tenants in common"
+  ],
+  "definition": "A joint account where each owner holds a share that can be unequal. A deceased owner's share goes to the estate."
+ },
+ {
+  "term": "UTMA account",
+  "chapter": 11,
+  "aliases": [
+   "custodial account",
+   "utma"
+  ],
+  "definition": "A custodial account for a minor. The gift is irrevocable. The custodian manages the assets until the minor reaches the age of majority."
+ },
+ {
+  "term": "Discretionary account",
+  "chapter": 11,
+  "aliases": [],
+  "definition": "An account where the rep may choose the security, the action, or the amount without asking first. It needs written customer authorization and firm approval."
+ },
+ {
+  "term": "Wrap account",
+  "chapter": 11,
+  "aliases": [
+   "wrap fee account"
+  ],
+  "definition": "An account that charges one annual fee, as a percent of assets, for all services. It has no commission per trade."
+ },
+ {
+  "term": "Traditional IRA",
+  "chapter": 12,
+  "aliases": [
+   "ira",
+   "traditional ira"
+  ],
+  "definition": "A retirement account. Contributions may be tax-deductible. Withdrawals are taxed as ordinary income. A 10% penalty applies before age 59½, with exceptions."
+ },
+ {
+  "term": "Roth IRA",
+  "chapter": 12,
+  "aliases": [],
+  "definition": "A retirement account funded with after-tax money. Qualified withdrawals are tax-free: the owner is at least 59½ and has held the account five years."
+ },
+ {
+  "term": "Variable annuity",
+  "chapter": 12,
+  "aliases": [
+   "variable annuities"
+  ],
+  "definition": "An insurance contract whose value follows subaccounts the owner picks. The owner bears the investment risk. It is a security, so the rep needs a securities registration and a state insurance license."
+ },
+ {
+  "term": "IPO (initial public offering)",
+  "chapter": 13,
+  "aliases": [
+   "initial public offering",
+   "ipo"
+  ],
+  "definition": "The first time a company sells its stock to the public. It is a primary market transaction. The company receives the proceeds."
+ },
+ {
+  "term": "Firm commitment underwriting",
+  "chapter": 13,
+  "aliases": [
+   "firm commitment"
+  ],
+  "definition": "The underwriter buys all the securities from the issuer and bears the risk of unsold shares."
+ },
+ {
+  "term": "Best efforts underwriting",
+  "chapter": 13,
+  "aliases": [
+   "best efforts"
+  ],
+  "definition": "The underwriter tries to sell the securities but does not guarantee the sale. Unsold securities go back to the issuer."
+ },
+ {
+  "term": "Red herring (preliminary prospectus)",
+  "chapter": 13,
+  "aliases": [
+   "red herring",
+   "preliminary prospectus"
+  ],
+  "definition": "A preliminary prospectus given during the cooling-off period. It has no final price. A red legend says the registration is not yet effective."
+ },
+ {
+  "term": "Regulation D",
+  "chapter": 13,
+  "aliases": [
+   "reg d",
+   "private placement"
+  ],
+  "definition": "An exemption that lets an issuer sell securities in a private placement, mainly to accredited investors, without full SEC registration."
+ },
+ {
+  "term": "Rule 144",
+  "chapter": 13,
+  "aliases": [],
+  "definition": "The rule for selling restricted and control securities. Restricted stock must be held six months for a reporting company and one year for a non-reporting company."
+ },
+ {
+  "term": "Securities Exchange Act of 1934",
+  "chapter": 14,
+  "aliases": [
+   "act of 1934",
+   "1934 act"
+  ],
+  "definition": "The law for the secondary market. It created the SEC and requires broker-dealer registration and periodic company reports. It bans insider trading and market manipulation."
+ },
+ {
+  "term": "Investment Company Act of 1940",
+  "chapter": 14,
+  "aliases": [
+   "1940 act"
+  ],
+  "definition": "The law that regulates investment companies, such as mutual funds, closed-end funds, and unit investment trusts."
+ },
+ {
+  "term": "Investment Advisers Act of 1940",
+  "chapter": 14,
+  "aliases": [],
+  "definition": "The law that regulates people and firms paid to give investment advice."
+ },
+ {
+  "term": "Insider trading",
+  "chapter": 14,
+  "aliases": [],
+  "definition": "Trading on material, nonpublic information, or telling someone else to trade on it. It is illegal."
+ },
+ {
+  "term": "SIPC",
+  "chapter": 14,
+  "aliases": [
+   "securities investor protection corporation"
+  ],
+  "definition": "The Securities Investor Protection Corporation. It protects customers if a member broker-dealer fails, up to $500,000 per customer, including $250,000 of cash. It does not cover market losses."
+ },
+ {
+  "term": "FINRA",
+  "chapter": 15,
+  "aliases": [],
+  "definition": "The self-regulatory organization that writes and enforces rules for broker-dealers and registered reps. The SEC oversees it."
+ },
+ {
+  "term": "MSRB",
+  "chapter": 15,
+  "aliases": [
+   "municipal securities rulemaking board"
+  ],
+  "definition": "The Municipal Securities Rulemaking Board. It writes rules for municipal securities dealers. It cannot enforce them. FINRA enforces for broker-dealers."
+ },
+ {
+  "term": "Form U4",
+  "chapter": 15,
+  "aliases": [
+   "u4"
+  ],
+  "definition": "The form a rep files to register with FINRA, a state, or an exchange. The firm must keep it up to date."
+ },
+ {
+  "term": "Form U5",
+  "chapter": 15,
+  "aliases": [
+   "u5"
+  ],
+  "definition": "The form a firm files when a registered rep leaves. The firm must file it within 30 days of the termination."
+ },
+ {
+  "term": "Fiscal policy",
+  "chapter": 16,
+  "aliases": [],
+  "definition": "Government decisions on taxes and spending. Congress and the President set it."
+ },
+ {
+  "term": "Monetary policy",
+  "chapter": 16,
+  "aliases": [],
+  "definition": "Central bank actions on the money supply and interest rates. The Federal Reserve sets it."
+ },
+ {
+  "term": "Federal funds rate",
+  "chapter": 16,
+  "aliases": [
+   "fed funds rate"
+  ],
+  "definition": "The rate banks charge each other for overnight loans. The Federal Reserve sets a target for it."
+ },
+ {
+  "term": "Discount rate",
+  "chapter": 16,
+  "aliases": [],
+  "definition": "The rate the Federal Reserve charges banks that borrow from it."
+ },
+ {
+  "term": "Inflation",
+  "chapter": 16,
+  "aliases": [],
+  "definition": "A general rise in prices. It lowers the buying power of money."
+ },
+ {
+  "term": "Wash sale",
+  "chapter": 16,
+  "aliases": [],
+  "definition": "Selling a security at a loss and buying the same or a substantially identical one within 30 days before or after the sale. The loss is not allowed for tax."
+ },
+ {
+  "term": "Long-term capital gain",
+  "chapter": 16,
+  "aliases": [
+   "long term capital gain"
+  ],
+  "definition": "A gain on an asset held more than one year. It is taxed at lower rates than short-term gains."
+ }
+]

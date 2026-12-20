@@ -1,1 +1,104 @@
-[]
+[
+  {
+    "id": "seed-intrinsic-value",
+    "term": "Intrinsic value",
+    "definition": "How far an option is in the money. Call: stock price minus strike. Put: strike minus stock price. It is never below zero. The rest of the premium is time value.",
+    "chapter": 9
+  },
+  {
+    "id": "seed-abc-jan-65-put",
+    "term": "ABC Jan 65 Put @ $3",
+    "definition": "A put on ABC stock, expires in January, strike $65, premium $3 per share. One contract is 100 shares, so it costs $300. Break-even is $62. The buyer risks $300 at most.",
+    "chapter": 9
+  },
+  {
+    "id": "seed-nav",
+    "term": "Net asset value (NAV)",
+    "definition": "A fund's total assets minus its liabilities. A mutual fund calculates it once a day, after the market closes.",
+    "chapter": 6
+  },
+  {
+    "id": "seed-nav-per-share",
+    "term": "NAV per share",
+    "definition": "Fund NAV divided by the shares outstanding. You buy and redeem mutual fund shares at the next NAV (forward pricing). A sales charge added to NAV gives the offering price.",
+    "chapter": 6
+  },
+  {
+    "id": "seed-prospectus",
+    "term": "Prospectus",
+    "definition": "The legal document that describes a securities offering: goals, risks, fees, and management. The investor must receive it at or before the sale.",
+    "chapter": 13
+  },
+  {
+    "id": "seed-act-1933",
+    "term": "Securities Act of 1933",
+    "definition": "The law for new issues (primary market). Issuers must register with the SEC and give full disclosure. It bans fraud. The SEC does not approve or guarantee the securities.",
+    "chapter": 13
+  },
+  {
+    "id": "seed-regulatory-element",
+    "term": "Regulatory Element",
+    "definition": "FINRA continuing education that each registered person must finish every year, by December 31, for each registration. If not, the person becomes CE inactive.",
+    "chapter": 15
+  },
+  {
+    "id": "seed-emma",
+    "term": "EMMA",
+    "definition": "Electronic Municipal Market Access. A free MSRB website with municipal bond disclosures, official statements, and trade prices.",
+    "chapter": 5
+  },
+  {
+    "id": "seed-529-plan",
+    "term": "529 plan",
+    "definition": "A state-sponsored education savings plan funded with after-tax money. Earnings are tax-free for qualified education costs. Non-qualified earnings are taxed plus a 10% penalty. A municipal fund security.",
+    "chapter": 12
+  },
+  {
+    "id": "seed-etn",
+    "term": "ETN (exchange-traded note)",
+    "definition": "An unsecured debt note from a bank that tracks an index. It holds no assets and pays no interest. You carry the issuer's credit risk.",
+    "chapter": 6
+  },
+  {
+    "id": "seed-hedge-fund",
+    "term": "Hedge fund",
+    "definition": "A private pooled fund for accredited investors, sold as a private placement. It uses leverage and short selling, limits withdrawals, and often charges 2% of assets and 20% of profits.",
+    "chapter": 6
+  },
+  {
+    "id": "seed-fnma",
+    "term": "FNMA (Fannie Mae)",
+    "definition": "A government-sponsored enterprise that buys mortgages and issues mortgage-backed securities. The full faith and credit of the US government does not back it.",
+    "chapter": 4
+  },
+  {
+    "id": "seed-gnma",
+    "term": "GNMA (Ginnie Mae)",
+    "definition": "A US government agency that guarantees pass-through certificates for FHA and VA mortgages. The full faith and credit of the US government backs it.",
+    "chapter": 4
+  },
+  {
+    "id": "seed-fhlmc",
+    "term": "FHLMC (Freddie Mac)",
+    "definition": "A government-sponsored enterprise that buys mortgages and issues mortgage-backed securities. The full faith and credit of the US government does not back it.",
+    "chapter": 4
+  },
+  {
+    "id": "seed-cmo",
+    "term": "CMO (collateralized mortgage obligation)",
+    "definition": "A security that splits mortgage cash flows into tranches with different maturities and risks. Main risks: prepayment risk and extension risk.",
+    "chapter": 4
+  },
+  {
+    "id": "seed-special-situation-fund",
+    "term": "Special situation fund",
+    "definition": "A fund that invests in companies facing a one-time event: a merger, spin-off, bankruptcy, takeover, or restructuring.",
+    "chapter": 6
+  },
+  {
+    "id": "seed-specialty-fund",
+    "term": "Specialty (sector) fund",
+    "definition": "A fund that invests in one industry, such as technology or health care. It is not diversified across industries, so it carries more risk.",
+    "chapter": 6
+  }
+]

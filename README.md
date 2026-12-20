@@ -17,7 +17,9 @@ Built on methods with strong evidence behind them:
 | Daily Review | The SM-2 queue: everything due today plus a set number of new items. Questions and flashcards mixed. |
 | Practice | Filter by chapter and source exam. Weak questions come first. Instant feedback. |
 | Flashcards | Add, edit, delete, bulk-import (Quizlet export format), and study your own term/definition cards. |
-| Exams | Cerifi exams in original question and A-D order, in tabs: Mastery, Final, Random Final, Quick Quizzes. Each exam runs as Practice (instant feedback) or Timed (1.4 minutes per question by default). |
+| Exams | Cerifi exams in original question and A-D order, in tabs: Mastery, Final, Random Final, Mix Final (a random mix of up to 85 questions from the first three). Each exam runs as Practice (instant feedback) or Timed (1.4 minutes per question by default). |
+| Past Exams | Every finished timed exam. Open one to review each question with your answer, the right answer, and the explanation. |
+| Codex | Drag over a word in any question and choose "I don't know this term". Known terms become flashcards. Others wait for your definition. |
 | Mock Exam | Timed, no feedback until the end. Defaults to the real exam: 75 questions, 105 minutes, 70% to pass. |
 | Settings | Export and import a JSON backup. Reset. |
 

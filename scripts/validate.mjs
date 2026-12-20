@@ -78,6 +78,19 @@ journal.transactions.forEach((t, i) => {
   if (Math.round(debit * 100) !== Math.round(credit * 100) || debit === 0) fail(where, `debits (${debit}) must equal credits (${credit})`)
 })
 
+// Glossary: every entry needs a term, a definition, and a chapter; terms are unique.
+const glossary = JSON.parse(readFileSync('src/data/glossary.json', 'utf8'))
+const gterms = new Set()
+glossary.forEach((g, i) => {
+  const where = `glossary.json[${i}] (${g.term ?? 'no term'})`
+  if (!g.term || !g.definition) fail(where, 'term and definition are required')
+  if (!Number.isInteger(g.chapter) || g.chapter < 1 || g.chapter > 16) fail(where, 'chapter must be 1 to 16')
+  if (!Array.isArray(g.aliases)) fail(where, 'aliases must be an array')
+  const k = String(g.term).toLowerCase()
+  if (gterms.has(k)) fail(where, 'duplicate term')
+  gterms.add(k)
+})
+
 console.log(`${count} questions, ${cards.length} seed flashcards, ${errors} errors`)
 console.log(`${journal.transactions.length} journal entries`)
 process.exit(errors ? 1 : 0)

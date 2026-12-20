@@ -63,7 +63,7 @@ export default function QuestionCard({ q, onExit, mode = 'practice', onAnswer, o
       {onExit && <button type="button" className="hud-x" aria-label="End session" title="End session" onClick={onExit}>✕</button>}
       <PaceBar paused={showFeedback} />
     </div>
-    <div className="card">
+    <div className="card" data-qid={q.id}>
       <div className="qmeta">
         {chapterName(q.chapter)}
         {q.section ? ` · ${q.section}` : ''}
@@ -80,7 +80,7 @@ export default function QuestionCard({ q, onExit, mode = 'practice', onAnswer, o
           else if (i === pick) cls += ' wrong'
         } else if (i === pick) cls += ' selected'
         return (
-          <button key={i} className={cls} disabled={showFeedback} onClick={() => choose(i)}>
+          <button key={i} className={cls} disabled={showFeedback} onClick={() => { if (window.getSelection()?.toString().trim()) return; choose(i) }}>
             <span className="letter">{LETTERS[i]}</span>
             {c}
           </button>

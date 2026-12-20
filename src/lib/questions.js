@@ -46,8 +46,18 @@ export const EXAM_TYPES = [
   { type: 'mastery', label: 'Mastery Exams' },
   { type: 'final', label: 'Final Exams' },
   { type: 'random_final', label: 'Random Final' },
-  { type: 'quick_quiz', label: 'Quick Quizzes' },
 ]
+
+// Mix Final: a random sample from the Mastery, Final, and Random Final exams.
+export const MIX_TYPES = ['mastery', 'final', 'random_final']
+export const MIX_MAX = 85
+export const MIX_POOL = QUESTIONS.filter((q) => MIX_TYPES.includes(q.source?.type))
+
+// n is capped at MIX_MAX and at the pool size. No question appears twice.
+export function mixFinal(n = MIX_MAX, rng = Math.random, pool = MIX_POOL) {
+  const count = Math.max(1, Math.min(Math.floor(n) || MIX_MAX, MIX_MAX, pool.length))
+  return shuffle(pool, rng).slice(0, count)
+}
 
 // { [type]: [{ name, qs }] }, with questions in Cerifi order (file order)
 // and exams sorted by name, numbers compared as numbers (Final Exam 2 before 10).

@@ -9,6 +9,9 @@ import PracticeMode from './pages/PracticeMode'
 import Review from './pages/Review'
 import MockExam from './pages/MockExam'
 import Exams from './pages/Exams'
+import PastExams from './pages/PastExams'
+import Codex from './pages/Codex'
+import TermFlagger from './components/TermFlagger'
 import Settings from './pages/Settings'
 
 const SIE_PAGES = [
@@ -17,6 +20,8 @@ const SIE_PAGES = [
   ['exams', 'Exams'],
   ['practice', 'Practice mode'],
   ['exam', 'Mock Exam'],
+  ['past-exams', 'Past Exams'],
+  ['codex', 'Codex'],
   ['settings', 'Settings'],
 ]
 
@@ -62,6 +67,8 @@ export default function App() {
         exams: <Exams query={query} />,
         flashcards: <PracticeMode key={hash} initialTab="flashcards" />, // old #/flashcards links
         exam: <MockExam />,
+        'past-exams': <PastExams key={hash} query={query} />,
+        codex: <Codex />,
         settings: <Settings />,
       }
   const view = views[page] ?? (accounting ? <AccountingDashboard /> : <Dashboard />)
@@ -80,6 +87,7 @@ export default function App() {
         ))}
       </nav>
       <main className="main">{view}</main>
+      {!accounting && <TermFlagger />}
     </div>
   )
 }

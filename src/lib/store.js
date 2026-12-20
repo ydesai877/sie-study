@@ -4,14 +4,15 @@
 //   attempts: [{ id, correct, ts, mode }],        // every answer ever given
 //   srs: { [id]: { ef, interval, reps, due, lapses } }, // SM-2 state per item (question or flashcard)
 //   cards: [{ id, term, definition, chapter }],   // user-added flashcards. ids 'user-*' = SIE (chapter is a number), 'acc-*' = Accounting (chapter is free text)
-//   exams: [{ ts, label, score, total, seconds, byChapter }],  label: 'Mock Exam' or a Cerifi exam name
+//   exams: [{ ts, label, score, total, seconds, byChapter, answers? }],  label: 'Mock Exam' or a Cerifi exam name; answers: [{ id, pick }] in exam order (pick = index in the question's own choices, null = skipped), saved from the Past Exams feature on
+//   terms: [{ id, term, norm, chapter, qids, ts, hits, definition?, cardId? }],  Codex: words flagged with "I don't know this term" (see lib/terms.js)
 //   settings: { dailyNew: 20 }
 // }
 import { useEffect, useState } from 'react'
 
 const KEY = 'sie-study:v1'
 
-const empty = () => ({ attempts: [], srs: {}, cards: [], exams: [], settings: { dailyNew: 20 } })
+const empty = () => ({ attempts: [], srs: {}, cards: [], exams: [], terms: [], settings: { dailyNew: 20 } })
 
 export function loadState() {
   try {

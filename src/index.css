@@ -348,3 +348,21 @@ html.focus .main { max-width: 820px; margin: 0 auto; padding: 2.5rem 1.25rem 3re
   .confetti { display: none; }
   .ring circle { transition: none !important; }
 }
+
+/* Past Exams review: answer rows are not buttons */
+.choice.review { cursor: default; animation: none; }
+
+/* "I don't know this term" chip and toast (see components/TermFlagger.jsx) */
+.choice { user-select: text; }
+.flag-chip {
+  position: fixed; transform: translateX(-50%); z-index: 40; cursor: pointer;
+  background: #04101f; color: var(--borderline); border: 1px solid var(--borderline); border-radius: 0;
+  padding: 0.45rem 0.9rem; font-family: var(--hud); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.8rem;
+  box-shadow: 0 0 16px rgba(255, 169, 77, 0.35);
+}
+.flag-chip:hover { background: rgba(255, 169, 77, 0.16); }
+.flag-toast {
+  position: fixed; left: 50%; bottom: 1.5rem; transform: translateX(-50%); z-index: 40; max-width: 90vw;
+  background: #04101f; color: var(--text); border: 1px solid var(--accent); padding: 0.6rem 1.1rem;
+  font-weight: 600; box-shadow: 0 0 18px rgba(51, 209, 242, 0.3); animation: q-rise 0.25s ease-out;
+}
