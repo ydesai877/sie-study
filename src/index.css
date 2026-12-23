@@ -366,3 +366,14 @@ html.focus .main { max-width: 820px; margin: 0 auto; padding: 2.5rem 1.25rem 3re
   background: #04101f; color: var(--text); border: 1px solid var(--accent); padding: 0.6rem 1.1rem;
   font-weight: 600; box-shadow: 0 0 18px rgba(51, 209, 242, 0.3); animation: q-rise 0.25s ease-out;
 }
+
+/* Reference page */
+.ref-search { width: 100%; max-width: 26rem; margin: 0 0 0.5rem; }
+.ref-wrap { overflow-x: auto; margin-bottom: 1rem; }
+.ref-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.ref-table th, .ref-table td { text-align: left; vertical-align: top; padding: 0.5rem 0.65rem; border-bottom: 1px solid var(--line); }
+.ref-table thead th { font-family: var(--hud); letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.78rem; color: var(--muted); white-space: nowrap; }
+.ref-table tbody th { font-weight: 600; color: var(--borderline); min-width: 9rem; }
+.ref-table td:nth-child(2) { min-width: 14rem; }
+.ref-table td:nth-child(3) { min-width: 14rem; }
+.ref-table tr:hover td, .ref-table tr:hover th { background: rgba(0, 200, 255, 0.05); }

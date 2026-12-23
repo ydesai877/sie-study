@@ -93,3 +93,6 @@ Always run `node scripts/validate.mjs` after adding/editing a file — it checks
 - Once ALL content is uploaded (16 chapters ✅, 4 masteries ✅, 10 finals, 1 random final, 49 quick quizzes), remind Yash to export flashcards (Settings → Export backup) so they can be merged into `src/data/flashcards.json`.
 - Don't push to GitHub or run `git push` — that's Yash's step on the Mac.
 - Prefer starting a new chat session per big batch of work (one final exam per session works well) over piling everything into one long session — keeps each session's context small and cheap. This file exists so a fresh session doesn't need the full backstory repeated in chat.
+
+## Reference page
+`#/reference` lists account types, rules, and formulas found in the questions. Data is `src/data/reference.json` (sections > tables > cols and rows). Edit the JSON to change the page. Rows in Accounts and Rules have: name, definition, what the questions test, mentions, example IDs.

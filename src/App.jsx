@@ -11,6 +11,7 @@ import MockExam from './pages/MockExam'
 import Exams from './pages/Exams'
 import PastExams from './pages/PastExams'
 import Codex from './pages/Codex'
+import Reference from './pages/Reference'
 import TermFlagger from './components/TermFlagger'
 import Settings from './pages/Settings'
 
@@ -22,6 +23,7 @@ const SIE_PAGES = [
   ['exam', 'Mock Exam'],
   ['past-exams', 'Past Exams'],
   ['codex', 'Codex'],
+  ['reference', 'Reference'],
   ['settings', 'Settings'],
 ]
 
@@ -69,6 +71,7 @@ export default function App() {
         exam: <MockExam />,
         'past-exams': <PastExams key={hash} query={query} />,
         codex: <Codex />,
+        reference: <Reference key={hash} query={query} />,
         settings: <Settings />,
       }
   const view = views[page] ?? (accounting ? <AccountingDashboard /> : <Dashboard />)

@@ -1,0 +1,1542 @@
+{
+ "sections": [
+  {
+   "key": "accounts",
+   "title": "Accounts",
+   "tables": [
+    {
+     "title": "Customer account types",
+     "cols": [
+      "Account",
+      "Definition",
+      "What the questions test",
+      "Mentions",
+      "Example IDs"
+     ],
+     "rows": [
+      [
+       "Margin account",
+       "An account in which the customer borrows money from the firm to buy securities. The securities are the collateral.",
+       "50% initial margin (Reg T); 25% maintenance for long, 30% for short; $2,000 minimum equity; new issues not marginable for 30 days",
+       "42",
+       "ch11-02, ch11-05, f9-38"
+      ],
+      [
+       "Cash account",
+       "An account in which the customer pays the full price for each purchase. The firm lends no money.",
+       "Pay in full, promptly and no later than 2 business days after settlement (Reg T)",
+       "24",
+       "ch11-08"
+      ],
+      [
+       "Options account",
+       "An account approved to trade options. The firm must know the customer's goals and experience first.",
+       "Send the latest Options Disclosure Document at or before opening; the signed options agreement is due within 15 days",
+       "8",
+       "ch11-06, ch11-11, f3-53"
+      ],
+      [
+       "Individual account",
+       "An account with one owner. Only that person may trade in it.",
+       "One owner; compared with joint and custodial accounts; SIPC counts each separate customer",
+       "10",
+       "ch14-17, m2-39"
+      ],
+      [
+       "Joint account, JTWROS",
+       "An account owned by two or more people. When one owner dies, the other owners get the whole account.",
+       "On a death, the survivor owns the whole account",
+       "6",
+       "ch11-20, f2-57, f3-51"
+      ],
+      [
+       "Joint account, tenants in common",
+       "An account owned by two or more people in set shares. A dead owner's share goes to that owner's estate.",
+       "Unequal shares allowed; a deceased owner's share goes to the estate",
+       "3",
+       "ch11-20, f3-51, m3-16"
+      ],
+      [
+       "Community property, tenants by the entirety",
+       "Joint ownership forms for married people. The rules depend on the state.",
+       "Joint ownership rules for spouses",
+       "2",
+       "f1-37, m3-16"
+      ],
+      [
+       "Custodial account (UGMA, UTMA)",
+       "An account that an adult manages for a minor. The assets belong to the minor. The gift cannot be taken back.",
+       "The custodian manages the account; the gift is irrevocable; the custodian cannot use the funds",
+       "16",
+       "ch11-12, ch11-13, ch11-17"
+      ],
+      [
+       "Trust account",
+       "An account that a trustee manages for the beneficiaries under a trust document.",
+       "The trustee signs; revocable, irrevocable, and testamentary trusts",
+       "16",
+       "ch11-12, ch11-16, ch11-18"
+      ],
+      [
+       "Fiduciary accounts (the group)",
+       "Accounts where one person must act for the benefit of another: trust, custodial, guardian, and estate accounts.",
+       "Trust, custodial, guardian, and estate accounts are fiduciary; a partnership account is not",
+       "5",
+       "ch11-12, ch11-16, f5-50"
+      ],
+      [
+       "Guardian or conservator account",
+       "An account that a court-named person manages for someone who cannot manage their own money.",
+       "A court-appointed guardian signs and assigns the securities",
+       "8",
+       "f6-43, f7-15, rf-54"
+      ],
+      [
+       "Estate account",
+       "An account that an executor or administrator manages for a person who died.",
+       "An executor or administrator acts for the deceased owner",
+       "7",
+       "ch16-19, f8-49"
+      ],
+      [
+       "Corporate account",
+       "An account in the name of a corporation. The firm needs a corporate resolution that names who may trade.",
+       "Needs a corporate resolution; shareholder approval is not needed",
+       "3",
+       "f1-51, f2-20, f7-42"
+      ],
+      [
+       "Partnership account",
+       "An account in the name of a partnership. The firm needs the partnership agreement.",
+       "Needs the signed partnership agreement",
+       "6",
+       "ch11-12, ch11-20"
+      ],
+      [
+       "Discretionary account",
+       "An account in which the representative may choose the security, the amount, or buy or sell, without asking the customer first.",
+       "Written customer authorization and principal approval; choosing buy or sell is discretion",
+       "10",
+       "ch10-10, ch10-15, ch11-15"
+      ],
+      [
+       "Power of attorney, trading authorization",
+       "A written document that lets another person trade in a customer's account. Limited authority covers trading only.",
+       "Durable and non-durable power of attorney; it ends at the owner's death; limited third-party trading authority",
+       "17",
+       "f4-50, f5-47, f6-72, f8-40"
+      ],
+      [
+       "Wrap account (fee-based)",
+       "An account that charges one yearly fee, as a percent of assets, instead of a commission on each trade.",
+       "One annual fee as a percent of assets; no commission per trade; an investment adviser product",
+       "2",
+       "ch11-01, f1-36"
+      ],
+      [
+       "Omnibus and active trader accounts",
+       "An omnibus account holds the trades of many customers together. An active trader account is for frequent traders.",
+       "Appear as wrong choices beside wrap and fiduciary accounts",
+       "1",
+       "f1-36"
+      ],
+      [
+       "Prime brokerage account",
+       "A service for large clients, such as hedge funds. One firm clears and reports trades from many dealers.",
+       "Used by institutional clients such as hedge funds; one consolidated statement",
+       "6",
+       "ch11-09, f3-52, f5-48"
+      ],
+      [
+       "Numbered account",
+       "An account that uses a number in place of the customer's name. The firm keeps a signed statement of who owns it.",
+       "The customer signs a statement of ownership that the firm keeps",
+       "1",
+       "f10-48"
+      ],
+      [
+       "TOD (transfer on death) registration",
+       "A way to name a person who gets the account when the owner dies, without probate.",
+       "The account passes to a named beneficiary",
+       "1",
+       "f2-58"
+      ],
+      [
+       "Street name registration",
+       "The firm holds the securities in its own name. The customer is the beneficial owner.",
+       "The firm holds the securities in its name for the customer",
+       "7",
+       "f3-24"
+      ],
+      [
+       "Employee accounts at another firm",
+       "Accounts of a firm's employees at a different broker-dealer. The employer firm must get notice and copies of records.",
+       "The employer firm gets notice and duplicate confirmations",
+       "5",
+       "ch10-06, f5-51, f6-77"
+      ]
+     ]
+    },
+    {
+     "title": "Education, retirement, and annuity accounts",
+     "cols": [
+      "Account",
+      "Definition",
+      "What the questions test",
+      "Mentions",
+      "Example IDs"
+     ],
+     "rows": [
+      [
+       "529 college savings plan",
+       "A state-run plan to save for education. Earnings are tax-free when spent on qualified education costs.",
+       "State-run; the owner keeps control; earnings are tax-free for qualified education; no income limit; up to $20,000 a year for K-12 tuition; non-qualified earnings are taxed plus a 10% penalty",
+       "29",
+       "ch12-15, ch12-17, f1-10"
+      ],
+      [
+       "Prepaid tuition plan",
+       "A 529 plan that lets you buy tuition credits today at today's price.",
+       "The second type of 529 plan, next to the savings plan",
+       "3",
+       "ch12-17, f4-19, f7-65"
+      ],
+      [
+       "Coverdell ESA",
+       "An education savings account. The limit is $2,000 a year for each child. Contributions are not deductible.",
+       "$2,000 a year per child; contributions are not deductible; income limits apply",
+       "6",
+       "f1-75, f4-19, f4-49"
+      ],
+      [
+       "ABLE account",
+       "A tax-advantaged savings account for a person whose disability began before age 46.",
+       "Disability must begin before age 46; the beneficiary is also the owner; the first $100,000 does not affect federal benefits",
+       "11",
+       "ch12-02, f3-18, f5-66"
+      ],
+      [
+       "Traditional IRA",
+       "A retirement account. Contributions may be tax-deductible. Withdrawals are taxed as ordinary income.",
+       "Contributions may be deductible; withdrawals are taxed as ordinary income; 10% penalty before age 59½; required minimum distributions from age 73",
+       "7",
+       "ch12-10, f4-45"
+      ],
+      [
+       "Roth IRA",
+       "A retirement account funded with after-tax money. Qualified withdrawals are tax-free.",
+       "After-tax contributions; qualified withdrawals are tax-free after age 59½ and 5 years",
+       "8",
+       "ch12-10, f4-45"
+      ],
+      [
+       "SEP IRA",
+       "A retirement plan in which an employer or a self-employed person puts money into IRAs.",
+       "Employer-funded plan for small businesses and the self-employed",
+       "3",
+       "f6-37, f10-31, rf-31"
+      ],
+      [
+       "Rollover IRA",
+       "An IRA that holds money moved from an employer plan such as a 401(k).",
+       "Moving plan assets into an IRA; the 60-day rule",
+       "1",
+       "f6-08, f10-46"
+      ],
+      [
+       "401(k) and Roth 401(k)",
+       "An employer retirement plan that takes payroll deferrals. A Roth 401(k) uses after-tax money.",
+       "Employee deferrals, often with an employer match",
+       "16",
+       "ch12-10, f1-07, f2-17"
+      ],
+      [
+       "403(b) tax-sheltered annuity",
+       "A retirement plan for employees of schools and nonprofit groups.",
+       "Plan for school and nonprofit employees",
+       "9",
+       "ch10-16, f2-17, f3-46"
+      ],
+      [
+       "457(b) plan",
+       "A deferred pay plan for employees of state and local governments and some nonprofit groups.",
+       "Plan for government and tax-exempt employers",
+       "4",
+       "f2-17, f5-12"
+      ],
+      [
+       "Profit-sharing plan",
+       "An employer plan in which the employer decides each year how much to put in.",
+       "Employer contributions set by the employer",
+       "2",
+       "f6-39, m3-20"
+      ],
+      [
+       "Defined benefit (pension) plan",
+       "A plan that promises a set benefit at retirement. The employer carries the investment risk.",
+       "The employer promises the benefit and carries the investment risk",
+       "11",
+       "f3-47, f10-46"
+      ],
+      [
+       "Defined contribution plan",
+       "A plan with set contributions. The benefit depends on investment results. The employee carries the risk.",
+       "The employee carries the investment risk",
+       "4",
+       "f1-07, f2-17"
+      ],
+      [
+       "Keogh (HR-10) plan",
+       "A retirement plan for self-employed people and their employees.",
+       "Plan for the self-employed",
+       "1",
+       "f6-37"
+      ],
+      [
+       "412(i) plan",
+       "A defined benefit plan that an employer funds with insurance or annuity contracts.",
+       "Defined benefit plan funded with insurance contracts",
+       "2",
+       "f2-17, f5-12"
+      ],
+      [
+       "ERISA-qualified plans",
+       "Private employer retirement plans that follow the federal ERISA law.",
+       "Federal rules for private retirement plans",
+       "16",
+       "ch12-13, f6-36, f6-39"
+      ],
+      [
+       "Variable annuity",
+       "An insurance contract. The money goes into a separate account of investments. The owner carries the investment risk.",
+       "Invested in a separate account; the owner bears the investment risk; accumulation and annuitization phases; needs securities and insurance licenses",
+       "44",
+       "ch12-04, ch12-11, ch12-12"
+      ],
+      [
+       "Fixed annuity",
+       "An insurance contract with a guaranteed rate of return. The insurer carries the investment risk.",
+       "The insurer guarantees the return from its general account",
+       "4",
+       "ch12-16, f1-04"
+      ],
+      [
+       "Deferred annuity",
+       "An annuity that pays out later. Earnings grow tax-deferred until the owner takes money out.",
+       "Earnings grow tax-deferred until withdrawn",
+       "5",
+       "ch12-06, f2-16"
+      ],
+      [
+       "Equity-indexed annuity",
+       "An annuity whose return follows a stock index, with a minimum guarantee.",
+       "Return tied to an index",
+       "1",
+       "f9-48"
+      ],
+      [
+       "Annuity payout options",
+       "The ways to take income from an annuity: life, period certain, unit refund, or joint and last survivor.",
+       "Life, period certain, unit refund, joint and last survivor",
+       "10",
+       "ch12-01, f2-21, f2-51"
+      ],
+      [
+       "Separate account and general account",
+       "A separate account holds variable product assets. The general account holds the insurer's own assets and backs fixed products.",
+       "Variable products use the separate account; fixed products use the general account",
+       "23",
+       "ch12-04, ch12-07, f1-04"
+      ],
+      [
+       "Variable life insurance",
+       "Permanent life insurance. The cash value is invested in a separate account and can rise or fall.",
+       "Cash value invested in a separate account",
+       "7",
+       "ch12-07, ch12-09, f4-24"
+      ],
+      [
+       "Dividend reinvestment plan (DRIP)",
+       "A plan that uses dividends to buy more shares of the same stock or fund.",
+       "Dividends buy more shares",
+       "3",
+       "ch06-16, ch06-21, f6-69"
+      ],
+      [
+       "Automatic investment and systematic plans",
+       "Plans that buy or sell on a set schedule, such as dollar cost averaging or a systematic withdrawal plan.",
+       "Regular purchases; dollar cost averaging; rights of accumulation",
+       "2",
+       "f8-06, m3-15"
+      ],
+      [
+       "Money market fund",
+       "A mutual fund that holds short-term, high-quality debt. It tries to keep a $1 share price.",
+       "Cash-like fund; stable value",
+       "10",
+       "ch06-13, ch16-13, f3-31"
+      ],
+      [
+       "Local government investment pool (LGIP)",
+       "A pooled fund in which local governments invest their spare cash.",
+       "Only municipal entities may invest",
+       "8",
+       "ch12-05, f4-25, f5-43"
+      ],
+      [
+       "Brokered CD",
+       "A bank certificate of deposit that a broker sells. The FDIC insures it up to the limit.",
+       "Early withdrawal penalty; FDIC insurance within limits",
+       "4",
+       "ch05-01, f5-75"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "rules",
+   "title": "Rules",
+   "tables": [
+    {
+     "title": "Laws",
+     "cols": [
+      "Law",
+      "Definition",
+      "What the questions test",
+      "Mentions",
+      "Example IDs"
+     ],
+     "rows": [
+      [
+       "Securities Act of 1933",
+       "The law for new issues. Issuers must register and give investors a prospectus.",
+       "New issues (primary market); registration statement, prospectus, cooling-off period; the SEC does not approve the securities",
+       "33",
+       "ch13-09, ch13-11, ch13-18"
+      ],
+      [
+       "Securities Exchange Act of 1934",
+       "The law for the secondary market. It created the SEC and covers broker-dealers, exchanges, and insider trading.",
+       "Secondary markets; created the SEC; broker-dealer registration; insider trading; issuer reports",
+       "18",
+       "ch13-01, ch13-03, ch14-04"
+      ],
+      [
+       "Investment Company Act of 1940",
+       "The law that regulates mutual funds, closed-end funds, and unit investment trusts.",
+       "Regulates investment companies: mutual funds, closed-end funds, UITs",
+       "23",
+       "ch06-05, ch06-20, ch06-31"
+      ],
+      [
+       "Trust Indenture Act of 1939",
+       "The law that requires a trust indenture and a trustee for large corporate bond issues.",
+       "Corporate bond issues need a trust indenture and a trustee",
+       "16",
+       "ch03-07, ch04-01, ch13-05"
+      ],
+      [
+       "SIPA and SIPC",
+       "The law and the group that protect customers if a broker-dealer fails. They do not cover market losses.",
+       "Up to $500,000 per separate customer, including $250,000 of cash; no cover for market losses",
+       "15",
+       "ch14-10, ch14-17, f1-25"
+      ],
+      [
+       "Securities Fraud Enforcement Act of 1988",
+       "The law that sets penalties for insider trading and requires firms to control it.",
+       "Penalties for insider trading",
+       "2",
+       "f2-48, m4-38"
+      ],
+      [
+       "Bank Secrecy Act",
+       "The base of US anti-money laundering rules. It requires reports of large cash transactions.",
+       "Report cash transactions over $10,000 on a Currency Transaction Report (FinCEN)",
+       "6",
+       "ch10-13, ch14-15, f2-10"
+      ],
+      [
+       "USA PATRIOT Act",
+       "The law that added the Customer Identification Program and other anti-money laundering duties.",
+       "Customer Identification Program; OFAC checks",
+       "6",
+       "ch14-11, f9-01, m4-49"
+      ],
+      [
+       "Uniform Securities Act, Blue Sky laws, NSMIA",
+       "State laws on securities and agents. NSMIA moved some oversight to the federal level.",
+       "State registration of agents and securities",
+       "7",
+       "ch14-06, ch14-07, f7-03"
+      ],
+      [
+       "Uniform Gifts and Transfers to Minors Acts",
+       "State laws that let an adult hold gifts of money or securities for a minor.",
+       "Custodial accounts for minors",
+       "8",
+       "ch11-13, ch11-17, f1-37"
+      ],
+      [
+       "Telephone Consumer Protection Act of 1991",
+       "The law on telemarketing calls: do-not-call lists and the hours you may call.",
+       "Do-not-call lists and calling hours",
+       "3",
+       "f4-40, f6-27, f10-40"
+      ],
+      [
+       "ERISA",
+       "The federal law that sets standards for private employer retirement plans.",
+       "Federal rules for private retirement plans",
+       "3",
+       "ch12-13, f6-39, f9-72"
+      ],
+      [
+       "ABLE (Better Life Experience) Act",
+       "The federal law that created tax-advantaged ABLE accounts.",
+       "Tax-advantaged accounts for people with disabilities",
+       "3",
+       "f8-76, f9-40, m3-19"
+      ],
+      [
+       "Penny stock rules",
+       "Rules that require extra disclosure and customer approval for low-priced stocks that trade OTC.",
+       "Extra disclosure for low-priced OTC stocks",
+       "7",
+       "ch10-16, ch10-19, f5-05"
+      ],
+      [
+       "Sarbanes-Oxley Act",
+       "A law on corporate financial reports and auditing, passed after accounting scandals.",
+       "Named once",
+       "1",
+       "m3-12"
+      ]
+     ]
+    },
+    {
+     "title": "SEC rules and regulations",
+     "cols": [
+      "Rule",
+      "Definition",
+      "What the questions test",
+      "Mentions",
+      "Example IDs"
+     ],
+     "rows": [
+      [
+       "Regulation T",
+       "The Federal Reserve rule on credit that brokers lend to customers to buy securities.",
+       "The Federal Reserve rule for credit that brokers extend to customers; 50% initial margin; payment deadlines",
+       "25",
+       "ch10-14, ch11-02, ch11-03"
+      ],
+      [
+       "Regulation D (Rules 504, 506)",
+       "Rules that let an issuer sell securities in a private placement without SEC registration.",
+       "Private placements; accredited investors",
+       "17",
+       "ch10-14, ch13-16, f1-20"
+      ],
+      [
+       "Cooling-off period and prospectus delivery",
+       "The time between the registration filing and the SEC's approval to sell. The firm may take indications of interest, not sell.",
+       "20-day cooling-off period for an IPO; preliminary prospectus",
+       "26",
+       "ch06-38, ch13-04"
+      ],
+      [
+       "Anti-money laundering (CIP, SAR, CTR, OFAC)",
+       "Rules to find the customer's identity and report suspicious activity and large cash deals.",
+       "Identify customers; report suspicious activity and cash over $10,000; screen against OFAC lists",
+       "19",
+       "ch10-13, ch14-08, ch14-11"
+      ],
+      [
+       "Insider trading and front running",
+       "Illegal trading on material nonpublic information, or ahead of a customer's order.",
+       "Trading on material nonpublic information or ahead of a customer order",
+       "16",
+       "ch08-18, ch08-20, ch14-01"
+      ],
+      [
+       "Rule 144",
+       "The rule for resale of restricted and control securities. It sets holding periods and volume limits.",
+       "Resale of restricted and control securities: holding period and volume limits",
+       "12",
+       "ch13-01, f4-37, f6-68"
+      ],
+      [
+       "Regulation Best Interest",
+       "The rule that requires a broker-dealer to act in the retail customer's best interest when it makes a recommendation.",
+       "Retail recommendations: disclosure, care, conflict-of-interest, and compliance duties",
+       "12",
+       "ch10-07, f7-02, m3-43"
+      ],
+      [
+       "Rule 12b-1",
+       "The rule that lets a mutual fund use fund assets to pay for distribution and marketing.",
+       "Fund distribution fee; at most 1% of net assets a year",
+       "11",
+       "ch06-12, ch06-34, ch06-37"
+      ],
+      [
+       "Red herring and free writing prospectus",
+       "A red herring is the preliminary prospectus. It has no price. A free writing prospectus is other offer material.",
+       "The preliminary prospectus has no price; limits on other offering material",
+       "11",
+       "ch13-13, f5-31, f7-35"
+      ],
+      [
+       "Rule 134 (tombstone ads)",
+       "The rule that limits what a tombstone ad may say. It names the issue and where to get a prospectus.",
+       "Limited content; not an offer",
+       "9",
+       "ch13-13, f3-35, f6-23"
+      ],
+      [
+       "Net capital rule (15c3-1)",
+       "The rule that makes a broker-dealer keep enough liquid capital to pay its customers and creditors.",
+       "Broker-dealer net capital reported to customers",
+       "9",
+       "ch14-16, f1-50"
+      ],
+      [
+       "Rule 15c2-12 and the official statement",
+       "The rule on disclosure for municipal bond issues. The official statement is the issuer's disclosure document.",
+       "Municipal disclosure documents",
+       "12",
+       "ch15-21, f1-53, f2-37"
+      ],
+      [
+       "Rule 415 (shelf registration)",
+       "The rule that lets an issuer register securities once and sell them in parts over up to 3 years.",
+       "Register once, sell in portions later",
+       "6",
+       "ch13-02, f4-36, f8-64"
+      ],
+      [
+       "Regulation A",
+       "An exemption for small public offerings. The issuer files an offering circular.",
+       "Small offerings with an offering circular",
+       "6",
+       "ch10-14, f2-09, f2-38"
+      ],
+      [
+       "Regulation S-P",
+       "The rule that requires firms to protect customer information and send privacy notices.",
+       "Customer privacy notices",
+       "6",
+       "ch10-18, f2-59, m3-13"
+      ],
+      [
+       "Regulation M",
+       "The rule that limits how underwriters and others may bid for or buy a security during a distribution.",
+       "Price stabilization during a distribution",
+       "6",
+       "ch14-04, f6-29"
+      ],
+      [
+       "Rule 144A",
+       "The rule that lets qualified institutional buyers trade restricted securities among themselves.",
+       "Resale of restricted securities to qualified institutional buyers",
+       "5",
+       "ch13-03, f2-49, f5-40"
+      ],
+      [
+       "Rule 147",
+       "An exemption for an offering that is sold only inside one state.",
+       "Intrastate offering exemption",
+       "3",
+       "f5-37, f7-30, rf-22"
+      ],
+      [
+       "Form CRS",
+       "A short document that tells retail customers about a firm's services, fees, and conflicts.",
+       "Customer relationship summary",
+       "3",
+       "f5-14, f10-51, rf-27"
+      ],
+      [
+       "Short-swing profit rule (Section 16)",
+       "The rule that makes insiders give back profits from a buy and sell within 6 months.",
+       "Insiders return profits on trades within six months",
+       "3",
+       "ch13-01, f4-37, f6-68"
+      ],
+      [
+       "Rule 15c3-3 (customer protection)",
+       "The rule that makes a firm keep customer cash and securities apart from the firm's own.",
+       "Keep customer assets separate from firm assets",
+       "2",
+       "f1-13"
+      ],
+      [
+       "Form 8-K, 10-K, 10-Q",
+       "Reports that public companies file: 8-K for events, 10-K yearly, 10-Q each quarter.",
+       "Issuer reports",
+       "2",
+       "ch14-03, m4-13"
+      ],
+      [
+       "Rule 145",
+       "The rule on securities that holders get in mergers and similar deals.",
+       "Securities issued in mergers and reclassifications",
+       "1",
+       "f7-31"
+      ],
+      [
+       "Rule 10b-5",
+       "The main anti-fraud rule under the 1934 Act. It bans false statements and insider trading.",
+       "Anti-fraud rule under the 1934 Act",
+       "1",
+       "m4-35"
+      ],
+      [
+       "Rule 15c2-4",
+       "The rule on how a firm handles money in an all-or-none or similar offering.",
+       "All-or-none offerings; funds held in escrow",
+       "1",
+       "m4-47"
+      ],
+      [
+       "Rule 15a-6",
+       "The rule that lets a foreign broker-dealer deal with US institutions under set conditions.",
+       "Foreign broker-dealers",
+       "1",
+       "f6-30"
+      ],
+      [
+       "Regulation S-ID",
+       "The rule that requires firms to have a program to find and stop identity theft.",
+       "Identity theft red flags",
+       "1",
+       "f2-64"
+      ],
+      [
+       "Regulation FD",
+       "The rule that bars a public company from sharing material news with only some investors.",
+       "Fair disclosure of material information",
+       "1",
+       "m4-01"
+      ],
+      [
+       "Regulations U, G, Q",
+       "Federal Reserve margin rules for banks and other lenders. They are not Reg T.",
+       "Named as wrong choices beside Reg T",
+       "1",
+       "ch11-03"
+      ]
+     ]
+    },
+    {
+     "title": "FINRA rules",
+     "cols": [
+      "Rule or topic",
+      "Definition",
+      "What the questions test",
+      "Mentions",
+      "Example IDs"
+     ],
+     "rows": [
+      [
+       "Suitability (Rule 2111)",
+       "The FINRA rule that a recommendation must fit the customer's profile.",
+       "Match a recommendation to the customer's profile: age, goals, risk, time horizon",
+       "54",
+       "ch04-09, ch06-28, ch10-03"
+      ],
+      [
+       "Supervision (Rule 3110)",
+       "The FINRA rule that requires a firm to supervise its agents and have written procedures.",
+       "Principal approval of new accounts and discretionary orders; review of correspondence",
+       "19",
+       "ch10-06, ch15-05, f1-30"
+      ],
+      [
+       "Gifts (Rule 3220)",
+       "The FINRA rule that limits gifts to a person who has a business link with the firm.",
+       "Gifts to one person limited to $300 a year",
+       "29",
+       "ch15-01, f1-11, f3-09"
+      ],
+      [
+       "Communications with the public (Rule 2210)",
+       "The FINRA rule on advertising, sales literature, and other messages. They must be fair and not misleading.",
+       "Retail, correspondence, and institutional communications; approval and filing",
+       "13",
+       "ch15-18, f1-33, f5-08"
+      ],
+      [
+       "Customer complaints and records (Rules 4512, 4513)",
+       "FINRA rules to keep customer account facts and a record of written complaints.",
+       "Keep written complaints for 4 years; customer account information",
+       "10",
+       "ch15-02, ch15-09, m4-43"
+      ],
+      [
+       "Registration (Form U4, U5, Rule 1210)",
+       "The FINRA rules for how a person registers with a firm, updates records, and leaves.",
+       "Register before acting as an agent; update the U4; file the U5 after termination",
+       "11",
+       "ch15-02, f2-28, f4-14"
+      ],
+      [
+       "Churning, guarantees, signing a customer's name",
+       "Prohibited practices: too many trades for commissions, promises of profit, and signing for a customer.",
+       "Prohibited practices",
+       "13",
+       "ch06-32, ch08-20, f1-46"
+      ],
+      [
+       "Order handling and best execution",
+       "The duty to get the best price for customer orders and not trade ahead of them.",
+       "Do not trade ahead of customer orders",
+       "21",
+       "ch08-14, f5-23, f5-35"
+      ],
+      [
+       "Manipulation and front running (Rules 5210, 5320)",
+       "FINRA rules against false market activity and against trading ahead of a customer order.",
+       "Wash sales, painting the tape, trading ahead of a customer",
+       "14",
+       "ch06-32, ch08-18, ch08-22"
+      ],
+      [
+       "5% markup policy (Rule 2121)",
+       "A guide that a markup, markdown, or commission must be fair. 5% is a guide, not a hard limit.",
+       "A markup or markdown must be fair; 5% is a guide, not a limit",
+       "14",
+       "ch07-22, f1-31, rf-52"
+      ],
+      [
+       "Continuing education (Rule 1240)",
+       "The FINRA rule for yearly training: a Regulatory Element and a Firm Element.",
+       "The Regulatory Element every year; the Firm Element set by the firm",
+       "8",
+       "ch15-22, f4-26, f9-21"
+      ],
+      [
+       "Outside activities (Rules 3270, 3280)",
+       "The FINRA rules that require written notice before outside business work or selling away.",
+       "Written notice to the firm before outside business activity or private securities transactions",
+       "11",
+       "ch15-19, f1-32, f5-72"
+      ],
+      [
+       "Options (Rule 2360)",
+       "The FINRA rule for options accounts, disclosure, and supervision.",
+       "Options Disclosure Document, account approval, options agreement within 15 days",
+       "12",
+       "ch11-06, ch11-11, f3-53"
+      ],
+      [
+       "Sharing in accounts (Rule 2150)",
+       "The FINRA rule that bars a representative from sharing in a customer's gains or losses without consent.",
+       "A representative needs written consent to share in a customer's account",
+       "6",
+       "ch15-16, f3-22, f3-39"
+      ],
+      [
+       "Arbitration",
+       "A way to settle disputes outside of court. Customers of a FINRA firm usually go to FINRA arbitration.",
+       "Disputes with customers go to FINRA arbitration",
+       "7",
+       "ch15-07, ch15-25, f3-40"
+      ],
+      [
+       "Senior investors, trusted contact (Rule 2165)",
+       "The FINRA rule that lets a firm ask for a trusted contact and hold money if it suspects exploitation.",
+       "A trusted contact and temporary holds for possible exploitation",
+       "9",
+       "ch10-02, f2-06, f9-48"
+      ],
+      [
+       "Rule 4210 (margin)",
+       "The FINRA rule for margin: maintenance margin levels and when to issue a call.",
+       "Maintenance margin: 25% long, 30% short",
+       "5",
+       "ch11-02, f3-49, f9-38"
+      ],
+      [
+       "Statutory disqualification (Rule 4530)",
+       "A status that bars a person from the securities industry because of certain crimes or orders. Firms must report some events.",
+       "Reports of certain events; a statutory disqualification bars registration",
+       "6",
+       "f3-16, f4-67, f10-15"
+      ],
+      [
+       "New issue rules (Rules 5130, 5131)",
+       "FINRA rules that bar a firm from selling hot new issues to insiders and certain accounts.",
+       "Restrictions on selling hot issues to insiders",
+       "6",
+       "ch14-04, ch14-19, f1-14"
+      ],
+      [
+       "BrokerCheck",
+       "A free FINRA tool that shows a broker's or firm's record.",
+       "The public database of broker records",
+       "5",
+       "ch15-07, f3-43, f7-13"
+      ],
+      [
+       "Good delivery",
+       "The rules for a valid transfer of securities, so the buyer can accept them.",
+       "Rules for a valid securities delivery",
+       "4",
+       "ch08-16, ch08-21, m2-23"
+      ],
+      [
+       "Know your customer (Rule 2090)",
+       "The duty to learn the key facts about each customer when an account is opened.",
+       "Know the essential facts about each customer",
+       "3",
+       "ch10-05, f1-09, f2-64"
+      ],
+      [
+       "Hold mail (Rule 3150)",
+       "The rule on when a firm may hold a customer's mail.",
+       "Written instructions with a time period; over 3 months needs an acceptable reason (convenience does not count)",
+       "1",
+       "rf-13"
+      ],
+      [
+       "Variable annuity rules (Rule 2330)",
+       "The FINRA rule on variable annuity sales: principal review and a reasonable basis to recommend.",
+       "Principal review and a suitability basis for annuity sales",
+       "2",
+       "ch12-11"
+      ],
+      [
+       "Borrowing from customers (Rule 3240)",
+       "The FINRA rule that limits loans between agents and customers.",
+       "Needs written firm procedures and firm approval",
+       "1",
+       "f4-15"
+      ]
+     ]
+    },
+    {
+     "title": "MSRB rules",
+     "cols": [
+      "Rule or topic",
+      "Definition",
+      "What the questions test",
+      "Mentions",
+      "Example IDs"
+     ],
+     "rows": [
+      [
+       "MSRB authority",
+       "The Municipal Securities Rulemaking Board writes rules for municipal dealers. FINRA enforces them. The SEC oversees the MSRB.",
+       "Writes the municipal market rules; FINRA enforces them; the SEC oversees",
+       "34",
+       "ch14-05, ch15-04, ch15-10"
+      ],
+      [
+       "Rule G-37 (political contributions)",
+       "The MSRB pay-to-play rule. It limits political gifts by municipal dealers to win business.",
+       "Pay-to-play limits on donations by municipal dealers",
+       "7",
+       "ch15-03, ch15-08, f3-41"
+      ],
+      [
+       "Municipal advisors",
+       "Firms or people who advise municipal issuers. They owe a fiduciary duty to the issuer.",
+       "Advisors owe a fiduciary duty to the municipal issuer",
+       "8",
+       "ch15-03, f4-16, m4-06"
+      ],
+      [
+       "Duplicate confirms for employee accounts",
+       "The rule that a firm sends copies of confirmations to the employer of an employee's account.",
+       "Send copies to the employer firm",
+       "5",
+       "ch10-06, f5-51, f6-77"
+      ],
+      [
+       "EMMA",
+       "The MSRB's free website for municipal disclosures, prices, and trade data.",
+       "The MSRB's free site for municipal disclosures and prices",
+       "4",
+       "ch15-12, m4-36, rf-42"
+      ],
+      [
+       "Municipal settlement",
+       "Regular-way settlement for municipal bonds is the next business day (T+1).",
+       "Regular-way settlement is T+1",
+       "3",
+       "ch05-03, ch08-23, f10-76"
+      ]
+     ]
+    },
+    {
+     "title": "Tax and retirement rules",
+     "cols": [
+      "Rule",
+      "Definition",
+      "What the questions test",
+      "Mentions",
+      "Example IDs"
+     ],
+     "rows": [
+      [
+       "Contribution limits and deductibility",
+       "Yearly limits on money put into retirement and education accounts, and when it is tax-deductible.",
+       "Who may deduct IRA contributions; income limits for Roth and Coverdell",
+       "25",
+       "ch12-10, f4-19, f4-45"
+      ],
+      [
+       "10% early withdrawal penalty",
+       "A tax penalty on withdrawals from a retirement plan before age 59½. Some exceptions apply.",
+       "Withdrawals before age 59½ are taxed and penalized, with exceptions",
+       "23",
+       "f1-10, f1-47, f2-56"
+      ],
+      [
+       "Required minimum distributions",
+       "The minimum yearly amount an owner must withdraw from a retirement account after a set age.",
+       "Start at age 73 for a traditional IRA; Roth IRAs have none during the owner's life",
+       "10",
+       "ch12-10, f4-45, f5-45"
+      ],
+      [
+       "Short-term and long-term gains",
+       "A gain on an asset held more than 1 year is long-term. Short-term gains are taxed at the ordinary rate.",
+       "Held more than 1 year is long-term",
+       "23",
+       "ch16-10, ch16-14, f1-29"
+      ],
+      [
+       "$3,000 capital loss deduction",
+       "Net capital losses first offset gains. Up to $3,000 more a year may offset ordinary income.",
+       "Net losses offset gains, then up to $3,000 of ordinary income a year",
+       "13",
+       "ch16-10, ch16-14, f1-29"
+      ],
+      [
+       "Cost basis",
+       "The amount you paid for an asset. It sets the gain or loss when you sell.",
+       "Purchase: price plus commission; gift: donor's basis; inheritance: value at death",
+       "21",
+       "ch16-14, ch16-17, ch16-19"
+      ],
+      [
+       "Municipal bond tax",
+       "Interest on most municipal bonds is free of federal income tax.",
+       "Interest is exempt from federal tax; in-state bonds are often exempt from state tax too",
+       "16",
+       "ch04-05, ch05-11, ch05-12"
+      ],
+      [
+       "Dividend taxation",
+       "Dividends are taxed as ordinary or qualified income. The payer reports them on Form 1099-DIV.",
+       "Qualified and ordinary dividends; Form 1099-DIV",
+       "6",
+       "ch16-18, f2-78, f8-50"
+      ],
+      [
+       "Annuity taxation",
+       "Only the earnings are taxed, as ordinary income, when the owner takes money out.",
+       "Only earnings are taxed, as ordinary income; last in, first out",
+       "8",
+       "ch12-06, f1-34, f2-16"
+      ],
+      [
+       "529 non-qualified withdrawals",
+       "Money not used for education: the earnings are taxed and a 10% penalty applies.",
+       "Earnings are taxed and carry a 10% penalty",
+       "11",
+       "ch12-15, ch12-17, f1-10"
+      ],
+      [
+       "Roth 5-year rule",
+       "A Roth IRA must be open 5 years, and the owner must be 59½, for earnings to come out tax-free.",
+       "Qualified Roth withdrawals need age 59½ and 5 years",
+       "3",
+       "ch12-10, f4-45"
+      ],
+      [
+       "Rollover rules",
+       "Rules for moving retirement money between accounts. You have 60 days to complete an indirect rollover.",
+       "60 days to complete; one indirect rollover per 12 months",
+       "3",
+       "f2-55"
+      ],
+      [
+       "Gift tax",
+       "A federal tax on large gifts. Each giver has a yearly amount that is excluded.",
+       "Annual exclusion; custodial gifts are irrevocable",
+       "6",
+       "f6-35, f7-37, f8-76"
+      ],
+      [
+       "Treasury interest",
+       "Interest on Treasury securities is taxed by the federal government and not by states.",
+       "Taxed by the federal government only",
+       "4",
+       "ch04-05, f3-75, f7-01"
+      ],
+      [
+       "Passive income, depletion, depreciation",
+       "Tax items of direct participation programs. They pass income and losses to investors.",
+       "Direct participation programs pass income and losses to the investor",
+       "14",
+       "ch06-36, f2-43"
+      ],
+      [
+       "Wash sale (tax rule)",
+       "If you sell at a loss and buy the same security within 30 days, you cannot take the loss.",
+       "A loss is not allowed if you buy the same security within 30 days",
+       "1",
+       "f8-53"
+      ]
+     ]
+    },
+    {
+     "title": "Market and trading rules",
+     "cols": [
+      "Rule",
+      "Definition",
+      "What the questions test",
+      "Mentions",
+      "Example IDs"
+     ],
+     "rows": [
+      [
+       "Settlement",
+       "The day the buyer pays and the seller delivers. Regular way is the next business day (T+1).",
+       "Regular way is T+1 for stocks, corporate and municipal bonds; options settle next day",
+       "57",
+       "ch01-14, ch05-03, ch05-06"
+      ],
+      [
+       "Regulation T payment",
+       "A customer must pay for a purchase in full within 2 business days after settlement.",
+       "Pay in full within 2 business days after settlement",
+       "11",
+       "f8-41, f10-32"
+      ],
+      [
+       "Order types",
+       "The ways to enter an order: market, limit, stop, stop limit, and time limits such as day or GTC.",
+       "Market, limit, stop, stop limit, day, GTC, all or none",
+       "27",
+       "ch07-01, ch07-07, ch07-23"
+      ],
+      [
+       "Short sales",
+       "A sale of borrowed shares. The seller hopes to buy them back at a lower price.",
+       "Borrow the shares first; sell short in a margin account; short-sale proceeds",
+       "13",
+       "ch07-02, ch07-11, ch07-21"
+      ],
+      [
+       "Margin rules",
+       "The rules on how much a customer must put up and keep in a margin account.",
+       "Initial 50%; maintenance 25% long and 30% short; margin calls",
+       "21",
+       "ch11-02, f3-49, f9-38"
+      ],
+      [
+       "Ex-date, record date, payable date",
+       "The key dates for a dividend. A buyer before the ex-date gets the dividend.",
+       "The ex-date is 1 business day before the record date; the price falls by the dividend",
+       "13",
+       "ch06-19, ch07-07, ch08-08"
+      ],
+      [
+       "Trading venues",
+       "The places where securities trade: exchanges, the OTC market, and the third and fourth markets.",
+       "Exchanges, OTC, third market, fourth market",
+       "24",
+       "ch07-01"
+      ],
+      [
+       "Underwriting types",
+       "The ways a dealer takes a new issue: firm commitment, best efforts, standby, all or none, and mini-max.",
+       "Firm commitment, best efforts, standby, all or none, mini-max",
+       "18",
+       "ch13-07, ch13-08, ch13-16"
+      ],
+      [
+       "Exempt securities and transactions",
+       "Securities and deals that do not need SEC registration, such as government and municipal bonds.",
+       "Government and municipal securities skip SEC registration",
+       "15",
+       "ch04-07, ch12-18, ch13-12"
+      ],
+      [
+       "Private placements, accredited and restricted stock",
+       "A sale to a few investors without SEC registration. Resale of the stock is limited.",
+       "Regulation D, Rule 144 holding period, control persons",
+       "49",
+       "ch06-02, ch06-04, ch06-25"
+      ],
+      [
+       "Sales charge limits",
+       "The maximum sales charge for a mutual fund is 8.5%. Breakpoints and a letter of intent can lower it.",
+       "Maximum 8.5%; breakpoints; letter of intent (13 months); rights of accumulation",
+       "30",
+       "ch06-01, ch06-11, ch06-23"
+      ],
+      [
+       "Share classes",
+       "Mutual fund share types that charge fees in different ways: front load, back-end load, and level load.",
+       "Class A front load, Class B back-end load, Class C level load",
+       "13",
+       "ch06-12, f2-25, f3-36"
+      ],
+      [
+       "Tender offers, proxies, voting",
+       "A tender offer asks holders to sell shares. A proxy lets another person vote your shares.",
+       "Statutory and cumulative voting; proxy solicitation",
+       "9",
+       "ch01-08, ch01-13, f1-72"
+      ],
+      [
+       "Antifraud, pump and dump, stabilization",
+       "Rules against false or misleading acts that move prices. Limited price support by an underwriter is allowed.",
+       "Manipulative practices are illegal; the underwriter may stabilize only at or below the offering price",
+       "11",
+       "ch14-04, ch14-12, ch16-08"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "formulas",
+   "title": "Formulas",
+   "tables": [
+    {
+     "title": "Bond formulas",
+     "cols": [
+      "Formula",
+      "Written out",
+      "Example IDs"
+     ],
+     "rows": [
+      [
+       "Annual interest",
+       "Coupon rate × par value (par is usually $1,000)",
+       "f10-05, m1-19"
+      ],
+      [
+       "Nominal yield",
+       "Annual interest ÷ par value",
+       "m1-36"
+      ],
+      [
+       "Current yield",
+       "Annual interest ÷ market price",
+       "ch02-05, f1-18, f5-28"
+      ],
+      [
+       "Yield order",
+       "Discount bond: YTM > current yield > nominal yield. Premium bond: nominal > current > YTM. Yield to worst is the lowest of YTM and YTC",
+       "m1-01"
+      ],
+      [
+       "Basis point",
+       "1 basis point = 0.01%; 100 basis points = 1%",
+       "ch02-07, f2-71"
+      ],
+      [
+       "Bond quotes",
+       "Quote of 98 means $980; spread is the ask minus the bid",
+       "m1-26, ch02-10"
+      ],
+      [
+       "Accrued interest",
+       "Annual interest × days since last coupon ÷ 360 (corporate and municipal bonds use 30/360; Treasuries use actual days)",
+       "ch08-03, ch08-05"
+      ],
+      [
+       "Conversion ratio",
+       "Par value ÷ conversion price",
+       "ch04-08, f2-66"
+      ],
+      [
+       "Parity",
+       "Common stock price × conversion ratio = convertible bond parity price",
+       "f6-61, f3-73"
+      ],
+      [
+       "Call price",
+       "Par value + call premium",
+       "ch03-07"
+      ],
+      [
+       "Accretion and amortization",
+       "A bought discount is accreted to par; a bought premium is amortized down to par",
+       "ch02-05"
+      ],
+      [
+       "Treasury bill quote",
+       "Quoted on a discount basis, not with a coupon",
+       "f3-78"
+      ],
+      [
+       "Real interest rate",
+       "Nominal rate − inflation rate",
+       "ch04-11"
+      ]
+     ]
+    },
+    {
+     "title": "Stock formulas",
+     "cols": [
+      "Formula",
+      "Written out",
+      "Example IDs"
+     ],
+     "rows": [
+      [
+       "Dividend yield",
+       "Annual dividend ÷ stock price",
+       "ch01-09, f5-77"
+      ],
+      [
+       "Preferred dividend",
+       "Dividend rate × par value",
+       "f1-68"
+      ],
+      [
+       "Cumulative preferred arrears",
+       "Missed annual dividends × number of years missed",
+       "m1-38, f5-01"
+      ],
+      [
+       "Price to earnings (P/E)",
+       "Stock price ÷ earnings per share",
+       "ch01-05, f3-69"
+      ],
+      [
+       "Stock split",
+       "Shares × split ratio; the price falls by the same ratio (2-for-1 halves the price)",
+       "ch08-08, f5-56"
+      ],
+      [
+       "Stock dividend",
+       "New shares = shares × dividend %; the price falls in proportion",
+       "ch01-06"
+      ],
+      [
+       "Ex-dividend price change",
+       "Price opens lower by the dividend amount on the ex-date",
+       "ch07-07, ch07-16"
+      ],
+      [
+       "Rights",
+       "Subscription: shares you own ÷ rights needed per new share",
+       "f6-67, f7-78"
+      ],
+      [
+       "Shares outstanding",
+       "Issued shares − treasury shares",
+       "f2-36"
+      ],
+      [
+       "Cumulative voting",
+       "Votes = shares owned × open board seats",
+       "m1-05"
+      ],
+      [
+       "ADR ratio",
+       "Number of foreign shares per American depositary receipt",
+       "ch01-01"
+      ],
+      [
+       "Net capital investment",
+       "Capital expenditure − noncash depreciation",
+       "ch01-05"
+      ]
+     ]
+    },
+    {
+     "title": "Fund formulas",
+     "cols": [
+      "Formula",
+      "Written out",
+      "Example IDs"
+     ],
+     "rows": [
+      [
+       "Net asset value (NAV) per share",
+       "(Total assets − liabilities) ÷ shares outstanding",
+       "f1-02, f1-42"
+      ],
+      [
+       "Public offering price (POP)",
+       "NAV ÷ (1 − sales charge %)",
+       "f5-59, f7-54, rf-40"
+      ],
+      [
+       "Sales charge %",
+       "(POP − NAV) ÷ POP",
+       "m2-28"
+      ],
+      [
+       "Redemption proceeds",
+       "Shares × NAV, less any back-end fee",
+       "ch06-23"
+      ],
+      [
+       "Expense ratio",
+       "Total expenses ÷ average net assets",
+       "ch06-07, f8-52, m2-27"
+      ],
+      [
+       "Breakpoints, letter of intent, rights of accumulation",
+       "Larger purchases get a lower sales charge; the letter of intent covers 13 months",
+       "ch06-11"
+      ],
+      [
+       "Hedge fund fees",
+       "Typical 2% management fee plus 20% of profits",
+       "f5-26"
+      ]
+     ]
+    },
+    {
+     "title": "Option formulas",
+     "cols": [
+      "Formula",
+      "Written out",
+      "Example IDs"
+     ],
+     "rows": [
+      [
+       "Option cost",
+       "Premium × 100 shares × number of contracts",
+       "f4-34, f1-60"
+      ],
+      [
+       "Intrinsic value",
+       "Call: stock price − strike price. Put: strike price − stock price. Never below zero",
+       "ch09-19, f10-18"
+      ],
+      [
+       "Time value",
+       "Premium − intrinsic value",
+       "f8-77, m3-41"
+      ],
+      [
+       "Break-even, long or short call",
+       "Strike price + premium",
+       "f7-04"
+      ],
+      [
+       "Break-even, long or short put",
+       "Strike price − premium",
+       "f7-04"
+      ],
+      [
+       "Protective put break-even",
+       "Stock cost + put premium",
+       "f1-60, f3-28"
+      ],
+      [
+       "Maximum gain and loss",
+       "Long call: loss = premium, gain unlimited. Short call: gain = premium, loss unlimited. Long put: loss = premium, gain = strike − premium. Short put: gain = premium, loss = strike − premium",
+       "ch09-11, ch09-14, ch09-27, f3-55, f5-22"
+      ],
+      [
+       "Index option value",
+       "Index level × 100",
+       "ch09-22"
+      ]
+     ]
+    },
+    {
+     "title": "Margin formulas",
+     "cols": [
+      "Formula",
+      "Written out",
+      "Example IDs"
+     ],
+     "rows": [
+      [
+       "Regulation T initial margin",
+       "50% of the purchase price, or of the short-sale proceeds",
+       "ch11-05, f5-49, f8-35, f9-45"
+      ],
+      [
+       "Equity",
+       "Market value − debit balance",
+       "f3-49"
+      ],
+      [
+       "Equity percent",
+       "Equity ÷ market value",
+       "f3-49"
+      ],
+      [
+       "Maintenance margin",
+       "25% of market value (long); 30% (short)",
+       "ch11-02"
+      ],
+      [
+       "Minimum equity",
+       "$2,000 to open a margin account",
+       "m3-42"
+      ],
+      [
+       "Payment due date",
+       "Settlement date + 2 business days",
+       "f8-41, f10-32"
+      ]
+     ]
+    },
+    {
+     "title": "Tax and other formulas",
+     "cols": [
+      "Formula",
+      "Written out",
+      "Example IDs"
+     ],
+     "rows": [
+      [
+       "Cost basis",
+       "Purchase price + commission",
+       "f1-41, f3-11"
+      ],
+      [
+       "Gift and inherited basis",
+       "Gift: donor's basis (for gains). Inheritance: market value at death",
+       "ch16-19"
+      ],
+      [
+       "Capital gain or loss",
+       "Sale proceeds − cost basis; net gains against losses, then deduct up to $3,000",
+       "f1-29"
+      ],
+      [
+       "Annuity units",
+       "Accumulation units build the value; annuity units set each payout",
+       "f2-15"
+      ],
+      [
+       "Good delivery arithmetic",
+       "Check the certificate amount, the name, and the endorsement",
+       "ch08-16, ch08-21, m2-23"
+      ],
+      [
+       "5% markup or markdown",
+       "Markup = price to customer − current market price",
+       "ch07-22, f1-31"
+      ],
+      [
+       "Dollar cost averaging",
+       "Fixed dollar amount at regular intervals; a concept, not a formula",
+       "f8-06"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
